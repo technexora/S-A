@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="30" x2="1080" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e6eff0"/>
+      <stop offset="1" stop-color="#f5eee4"/>
+    </linearGradient>
+    <linearGradient id="pillow" x1="320" y1="270" x2="850" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fffefa"/>
+      <stop offset="1" stop-color="#d5dedc"/>
+    </linearGradient>
+    <filter id="shadow" x="160" y="185" width="900" height="550" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v800H0z"/>
+  <path fill="#d6c3a9" d="M0 660h1200v140H0z"/>
+  <rect x="114" y="106" width="274" height="340" rx="8" fill="#c6d9db"/>
+  <path fill="#e4ede8" d="M128 320c60-76 103-45 133 1 35-56 70-72 113-23v134H128V320z"/>
+  <path stroke="#f5eee4" stroke-width="14" d="M251 120v312M128 278h246"/>
+  <ellipse cx="617" cy="642" fill="#544d46" fill-opacity=".23" filter="url(#shadow)" rx="376" ry="37"/>
+  <path fill="#8d7056" d="M180 550h841v105H180z"/>
+  <path fill="#705740" d="M218 640h28v117h-28zm742 0h28v117h-28z"/>
+  <path fill="#e8e1d7" d="M209 417a38 38 0 0 1 38-38h710a38 38 0 0 1 38 38v141H209V417z"/>
+  <path fill="#b4c1bc" d="M252 453c0-63 54-114 121-114h162c66 0 120 51 120 114v54H252v-54z"/>
+  <path fill="url(#pillow)" d="M268 431c0-51 44-92 99-92h152c55 0 99 41 99 92v71H268v-71z"/>
+  <path stroke="#c5d0cb" stroke-width="5" d="M291 413c87 28 194 29 301 0m-286 38c86 27 184 27 272 0"/>
+  <path fill="#d7c6ae" d="M636 453c0-63 54-114 121-114h162c66 0 120 51 120 114v54H636v-54z"/>
+  <path fill="#fffdf8" d="M652 431c0-51 44-92 99-92h152c55 0 99 41 99 92v71H652v-71z"/>
+  <path stroke="#dacdbb" stroke-width="5" d="M675 413c87 28 194 29 301 0m-286 38c86 27 184 27 272 0"/>
+  <path fill="#d6e0db" d="M209 505c175 22 447 18 786-6v59H209v-53z"/>
+  <path fill="#6d8580" d="M834 519c52 3 107 1 161-4v43H834v-39z"/>
+  <path stroke="#c5d0cb" stroke-width="4" d="M856 523v31m38-32v32m38-32v32m38-33v33"/>
+</svg>

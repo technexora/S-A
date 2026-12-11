@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4096" height="3072" viewBox="0 0 3840 2880" fill="none">
+  <defs>
+    <linearGradient id="backdrop" x1="380" y1="170" x2="3350" y2="2780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8fafb"/>
+      <stop offset=".58" stop-color="#e8edef"/>
+      <stop offset="1" stop-color="#d5dddf"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="1920" y1="1710" x2="1920" y2="2880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e2e8e9"/>
+      <stop offset="1" stop-color="#cfd8da"/>
+    </linearGradient>
+    <linearGradient id="sheetTop" x1="970" y1="885" x2="2830" y2="1795" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#74a78d"/>
+      <stop offset=".48" stop-color="#3f7f62"/>
+      <stop offset="1" stop-color="#285b48"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0" cy="0" r="1" gradientTransform="matrix(1840 0 0 1210 1510 740)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".74"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="380" y="1300" width="3150" height="1250" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="76"/>
+    </filter>
+    <filter id="boardShadow" x="605" y="790" width="2770" height="1500" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+  </defs>
+  <path fill="url(#backdrop)" d="M0 0h3840v2880H0z"/>
+  <path fill="url(#floor)" d="M0 1730c935-115 2080-123 3840-8v1158H0V1730z"/>
+  <path fill="url(#light)" d="M0 0h3840v2880H0z"/>
+  <ellipse cx="1985" cy="2040" fill="#62716e" fill-opacity=".28" filter="url(#shadow)" rx="1450" ry="200"/>
+  <path fill="#213f36" fill-opacity=".32" filter="url(#boardShadow)" d="m740 1200 1950 0 760 460-1950 0-760-460z"/>
+
+  <g>
+    <path fill="#244b3b" d="m1480 1800 1900 0v92H1480z"/>
+    <path fill="#193e32" d="m2700 1420 680 380v92l-680-380v-92z"/>
+    <path fill="#477b60" d="m800 1420 1900 0 680 380-1900 0-680-380z"/>
+
+    <path fill="#315c49" d="m1580 1640 1900 0v88H1580z"/>
+    <path fill="#214838" d="m2800 1260 680 380v88l-680-380v-88z"/>
+    <path fill="#91b49e" d="m900 1260 1900 0 680 380-1900 0-680-380z"/>
+
+    <path fill="#315c49" d="m1680 1480 1900 0v88H1680z"/>
+    <path fill="#214838" d="m2900 1100 680 380v88l-680-380v-88z"/>
+    <path fill="url(#sheetTop)" d="m1000 1100 1900 0 680 380-1900 0-680-380z"/>
+  </g>
+
+  <path fill="#fff" fill-opacity=".16" d="m1060 1124 1814 0 598 334-1814 0-598-334z"/>
+  <path stroke="#c6d9cf" stroke-opacity=".65" stroke-width="12" d="m1125 1146 1740 0"/>
+  <path stroke="#1b4738" stroke-opacity=".45" stroke-width="12" d="m1190 1434 1740 0"/>
+  <path stroke="#d7e3dd" stroke-opacity=".8" stroke-width="12" d="m1015 1312 1870 0"/>
+  <path stroke="#264e3e" stroke-opacity=".55" stroke-width="10" d="m1480 1848 1900 0"/>
+</svg>

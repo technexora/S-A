@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4096" height="3072" viewBox="0 0 3840 2880" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="3840" y2="2880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8fafb"/>
+      <stop offset="1" stop-color="#d8e0e1"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="900" y1="900" x2="2920" y2="1500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eef1de"/>
+      <stop offset=".22" stop-color="#c5d0a6"/>
+      <stop offset=".56" stop-color="#8ba475"/>
+      <stop offset=".82" stop-color="#d7ddc4"/>
+      <stop offset="1" stop-color="#728b63"/>
+    </linearGradient>
+    <filter id="shadow" x="300" y="630" width="3300" height="1700" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="76"/>
+    </filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h3840v2880H0z"/>
+  <path fill="#e1e6e5" d="M0 1760c1080-95 2430-95 3840 0v1120H0V1760z"/>
+  <ellipse cx="1980" cy="1970" fill="#50605b" fill-opacity=".24" filter="url(#shadow)" rx="1450" ry="180"/>
+  <g transform="rotate(-8 1950 1440)">
+    <path fill="#75885f" d="m850 1620 1990 0 250 250-1990 0-250-250z"/>
+    <path fill="url(#tube)" d="m850 1500 1990 0 250 250-1990 0-250-250z"/>
+    <ellipse cx="850" cy="1625" fill="#a5b484" rx="120" ry="126"/>
+    <ellipse cx="850" cy="1625" fill="#455a40" rx="66" ry="72"/>
+    <ellipse cx="2840" cy="1625" fill="#84986b" rx="120" ry="126"/>
+    <ellipse cx="2840" cy="1625" fill="#d2dbc0" rx="66" ry="72"/>
+    <path stroke="#f8f8e9" stroke-opacity=".72" stroke-width="24" d="m930 1515 1870 0"/>
+
+    <path fill="#8a986e" d="m1130 1250 1880 0 220 220-1880 0-220-220z"/>
+    <path fill="url(#tube)" d="m1130 1145 1880 0 220 220-1880 0-220-220z"/>
+    <ellipse cx="1130" cy="1255" fill="#c1cba5" rx="105" ry="110"/>
+    <ellipse cx="1130" cy="1255" fill="#526346" rx="54" ry="59"/>
+    <ellipse cx="3010" cy="1255" fill="#87986b" rx="105" ry="110"/>
+    <ellipse cx="3010" cy="1255" fill="#e2e7d5" rx="54" ry="59"/>
+    <path stroke="#fff" stroke-opacity=".72" stroke-width="20" d="m1200 1160 1770 0"/>
+
+    <path fill="#988f65" d="m1390 925 1710 0 185 185-1710 0-185-185z"/>
+    <path fill="url(#tube)" d="m1390 835 1710 0 185 185-1710 0-185-185z"/>
+    <ellipse cx="1390" cy="927" fill="#ccd1ad" rx="88" ry="94"/>
+    <ellipse cx="1390" cy="927" fill="#65744c" rx="43" ry="49"/>
+    <ellipse cx="3100" cy="927" fill="#a3a77c" rx="88" ry="94"/>
+    <ellipse cx="3100" cy="927" fill="#e5e9d8" rx="43" ry="49"/>
+    <path stroke="#fff" stroke-opacity=".75" stroke-width="18" d="m1450 850 1605 0"/>
+  </g>
+  <path stroke="#fff" stroke-opacity=".18" stroke-width="24" d="M0 1780c1070-88 2480-88 3840 0"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="room" x1="90" y1="0" x2="1110" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#edf0eb"/>
+      <stop offset="1" stop-color="#eee2d4"/>
+    </linearGradient>
+    <linearGradient id="throw" x1="450" y1="330" x2="900" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9c7762"/>
+      <stop offset="1" stop-color="#6f5145"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#room)" d="M0 0h1200v800H0z"/>
+  <path fill="#b9d1d1" d="M92 80h292v302H92z"/>
+  <path fill="#e7efec" d="M106 260c61-61 108-36 145 10 35-46 76-61 119-16v114H106V260z"/>
+  <path stroke="#f8f5ef" stroke-width="14" d="M245 92v276M106 220h264"/>
+  <path fill="#b99c7e" d="M0 640h1200v160H0z"/>
+  <path fill="#9b7a5e" d="M167 418a48 48 0 0 1 48-48h745a48 48 0 0 1 48 48v224H167V418z"/>
+  <path fill="#d3c5b2" d="M195 446a32 32 0 0 1 32-32h710a32 32 0 0 1 32 32v154H195V446z"/>
+  <path fill="#f6f2e9" d="M223 451c0-29 23-52 52-52h160c29 0 52 23 52 52v82H223v-82zm289 0c0-29 23-52 52-52h160c29 0 52 23 52 52v82H512v-82z"/>
+  <path fill="url(#throw)" d="M527 481c131 18 265 13 442-15v207H527V481z"/>
+  <path fill="#896552" d="M583 492c39 27 61 74 61 132v49h-63V492h2zm108-7c47 28 72 77 72 139v49h-65V485h-7zm120-9c42 29 65 76 65 135v62h-63V476h-2z"/>
+  <path stroke="#c0a08a" stroke-width="4" d="M553 510c123 18 262 14 389-7m-378 35c124 17 258 13 376-7"/>
+  <path fill="#69564b" d="M206 623h38v127h-38zm741 0h38v127h-38z"/>
+  <path fill="#d5b896" d="M0 664h1200v136H0z"/>
+  <path fill="#c3a17e" d="M0 650h1200v19H0z"/>
+  <path fill="#fff" fill-opacity=".16" d="M0 0h1200v800H0z"/>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4096" height="3072" viewBox="0 0 3840 2880" fill="none">
+  <defs>
+    <linearGradient id="background" x1="360" y1="100" x2="3510" y2="2780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fafbfc"/>
+      <stop offset=".58" stop-color="#edf0f1"/>
+      <stop offset="1" stop-color="#d9e0e2"/>
+    </linearGradient>
+    <linearGradient id="epoxy" x1="1080" y1="800" x2="2060" y2="1890" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d66b50"/>
+      <stop offset=".3" stop-color="#a94232"/>
+      <stop offset=".65" stop-color="#762a26"/>
+      <stop offset="1" stop-color="#c75a42"/>
+    </linearGradient>
+    <linearGradient id="epoxyLight" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#d8795b"/>
+      <stop offset=".5" stop-color="#9e3b2e"/>
+      <stop offset="1" stop-color="#642722"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#6f7778"/>
+      <stop offset=".2" stop-color="#e2e4e3"/>
+      <stop offset=".48" stop-color="#929a9a"/>
+      <stop offset=".7" stop-color="#f0f1ef"/>
+      <stop offset="1" stop-color="#727b7d"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#e9bd89"/>
+      <stop offset=".36" stop-color="#a9673d"/>
+      <stop offset=".65" stop-color="#d29461"/>
+      <stop offset="1" stop-color="#74462f"/>
+    </linearGradient>
+    <filter id="shadow" x="250" y="1460" width="3380" height="950" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="76"/>
+    </filter>
+  </defs>
+  <path fill="url(#background)" d="M0 0h3840v2880H0z"/>
+  <path fill="#e1e7e8" d="M0 1790c1000-95 2440-95 3840 0v1090H0V1790z"/>
+  <ellipse cx="1910" cy="2050" fill="#455052" fill-opacity=".26" filter="url(#shadow)" rx="1450" ry="180"/>
+
+  <g>
+    <path fill="#535c5e" d="M1030 1650h720v125h-720z"/>
+    <path fill="url(#metal)" d="M1010 1600h760v92h-760z"/>
+    <path fill="#9ea5a4" d="M1040 1575h700v42h-700z"/>
+    <path fill="url(#epoxy)" d="M1180 1460v-250c0-70 55-125 125-125h170c70 0 125 55 125 125v250h-420z"/>
+    <path fill="#812d27" d="M1145 1450h490v120h-490z"/>
+    <path fill="#b84c39" d="M1110 1430h560v65h-560z"/>
+    <path fill="url(#epoxyLight)" d="M1210 1180h360v-90c0-55 45-100 100-100h140v150h-80v555h-520z"/>
+    <path fill="#7c2d27" d="M1195 1120h400v54h-400z"/>
+    <path fill="#c85a43" d="M1170 1280h450v42h-450zm0 112h450v42h-450zm0 112h450v42h-450z"/>
+    <path fill="url(#metal)" d="M1320 725h130v304h-130z"/>
+    <path fill="#aeb4b3" d="M1295 690h180v65h-180z"/>
+    <path fill="url(#copper)" d="M1370 620h30v90h-30z"/>
+    <path fill="#555d5e" d="M1340 600h90v36h-90z"/>
+    <path fill="url(#metal)" d="M1325 1575h115v220h-115z"/>
+    <path fill="url(#copper)" d="M1350 1770h65v115h-65z"/>
+  </g>
+
+  <g transform="rotate(-8 2600 1360)">
+    <path fill="#5a6263" d="M2050 1470h1050v100H2050z"/>
+    <path fill="url(#metal)" d="M2030 1422h1085v65H2030z"/>
+    <path fill="url(#epoxy)" d="M2180 1160h580v250h-580z"/>
+    <path fill="#742b26" d="M2140 1125h660v90h-660z"/>
+    <path fill="#c85941" d="M2160 1225h620v38h-620zm0 72h620v38h-620z"/>
+    <path fill="url(#copper)" d="M1980 1280h225v80h-225z"/>
+    <path fill="#75462f" d="M1930 1260h85v120h-85z"/>
+    <path fill="url(#copper)" d="M2750 1280h340v80h-340z"/>
+    <path fill="#6d432e" d="M3050 1260h105v120h-105z"/>
+    <path fill="url(#metal)" d="M1935 1295h140v52h-140zm1040 0h180v52h-180z"/>
+    <circle cx="2210" cy="1168" r="28" fill="#e3b17f"/>
+    <circle cx="2730" cy="1168" r="28" fill="#e3b17f"/>
+  </g>
+
+  <g transform="rotate(8 2850 1810)">
+    <path fill="#566061" d="M2440 1900h700v90h-700z"/>
+    <path fill="url(#metal)" d="M2415 1860h750v58h-750z"/>
+    <path fill="url(#epoxy)" d="M2560 1670h420v180h-420z"/>
+    <path fill="#762c27" d="M2515 1635h510v62h-510z"/>
+    <path fill="#c45a42" d="M2540 1705h460v34h-460zm0 62h460v34h-460z"/>
+    <path fill="url(#copper)" d="M2330 1740h260v54h-260zm620 0h280v54h-280z"/>
+    <path fill="url(#metal)" d="M2325 1750h78v34h-78zm850 0h74v34h-74z"/>
+  </g>
+
+  <path stroke="#fff" stroke-opacity=".28" stroke-width="16" d="M0 1820c1100-90 2490-90 3840 0"/>
+</svg>

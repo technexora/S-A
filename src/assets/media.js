@@ -1,0 +1,53 @@
+// Centralized media registry served from public/images/
+export const MEDIA = {
+  heroIndustrial: '/images/hero-industrial.jpg',
+  companySanergy: '/images/company-sanergy.jpg',
+  companySanergyUnitTwo: '/images/sanergy-unit-ii-facility.jpg',
+  companyMarketing: '/images/company-marketing.jpg',
+  companyThird: '/images/company-third.jpg',
+  aboutEditorial: '/images/about-editorial.jpg',
+  prodPlasticBins: '/images/prod-plastic-bins.jpg',
+  prodPlasticStorage: '/images/prod-plastic-storage.jpg',
+  prodFiberGlassSheet: '/images/fiberglass-sheet-4k.svg',
+  prodFiberGlassSheetVariant1: '/images/fiberglass-sheet-yellow-only.jpg',
+  prodFiberGlassSheetVariant2: '/images/fiberglass-sheet-variant-2.jpg',
+  prodFiberGlassSheetVariant3: '/images/fiberglass-sheet-variant-3.jpg',
+  prodFiberGlassSheetVariant4: '/images/fiberglass-sheet-variant-4.jpg',
+  prodFiberGlassLinkBoardComponents: Array.from(
+    { length: 16 },
+    (_, index) =>
+      `/images/fiber-glass-link-board-component-${String(index + 1).padStart(2, '0')}.jpg`
+  ),
+  prodEpoxyBushing: '/images/epoxy-bushing-4k.svg',
+  prodEpoxyBushingVariants: Array.from(
+    { length: 16 },
+    (_, index) => `/images/epoxy-bushing-variant-${String(index + 1).padStart(2, '0')}.jpg`
+  ),
+  prodEpoxyInsulatorVariants: Array.from(
+    { length: 8 },
+    (_, index) => `/images/epoxy-insulator-variant-${String(index + 1).padStart(2, '0')}.jpg`
+  ),
+  prodFilamentCylinderTubeVariants: Array.from(
+    { length: 12 },
+    (_, index) => `/images/filament-cylinder-tube-variant-${String(index + 1).padStart(2, '0')}.jpg`
+  ),
+  prodCopperRiserAssemblyBoardVariants: Array.from(
+    { length: 12 },
+    (_, index) =>
+      `/images/copper-riser-assembly-board-variant-${String(index + 1).padStart(2, '0')}.jpg`
+  ),
+  prodFiberGlassTubes: '/images/fiberglass-tubes-4k.svg',
+  prodTransformerRadiator: '/images/transformer-radiator-4k.svg',
+  prodCopperRiserBoard: '/images/copper-riser-board-4k.svg',
+  prodPrecompressedBoard: '/images/precompressed-board-4k.svg',
+  prodInsulatingPaper: '/images/insulating-paper-4k.svg',
+  prodTransformer: '/images/prod-transformer.jpg',
+  prodHardwareElectrical: '/images/prod-hardware-electrical.jpg',
+  homeTextiles: '/images/home-textiles.svg',
+  homeTextilesHero: '/images/home-textiles-hero-3d.svg',
+  homeTextilePillows: '/images/home-textiles-pillows.svg',
+  homeTextileQuilt: '/images/home-textiles-quilt.svg',
+  homeTextileBlanket: '/images/home-textiles-blanket.svg',
+  homeTextileCushions: '/images/home-textiles-cushions.svg',
+  clienteleLogos: '/images/clientele-logos.png',
+};

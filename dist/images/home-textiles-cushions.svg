@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="room" x1="65" y1="0" x2="1125" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f5efe5"/>
+      <stop offset="1" stop-color="#d9e2df"/>
+    </linearGradient>
+    <linearGradient id="sofa" x1="600" y1="365" x2="600" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e0d4c2"/>
+      <stop offset="1" stop-color="#b39a7b"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#room)" d="M0 0h1200v800H0z"/>
+  <rect x="102" y="82" width="276" height="290" rx="7" fill="#bed4d5"/>
+  <path fill="#e9f0e9" d="M116 260c54-47 97-38 135 3 39-48 75-62 113-20v115H116V260z"/>
+  <path stroke="#f8f5ef" stroke-width="14" d="M247 95v264M116 220h248"/>
+  <path fill="#c3a17e" d="M0 640h1200v160H0z"/>
+  <path fill="#92775e" d="M161 438a48 48 0 0 1 48-48h782a48 48 0 0 1 48 48v216H161V438z"/>
+  <path fill="url(#sofa)" d="M190 450a30 30 0 0 1 30-30h760a30 30 0 0 1 30 30v157H190V450z"/>
+  <path fill="#c5af93" d="M170 574h872v91H170z"/>
+  <path fill="#82684f" d="M205 645h31v102h-31zm748 0h31v102h-31z"/>
+  <path fill="#6f8580" d="M274 439c0-24 19-43 43-43h148c24 0 43 19 43 43v108H274V439z"/>
+  <path fill="#e7d5bd" d="M482 425c0-24 19-43 43-43h148c24 0 43 19 43 43v122H482V425z"/>
+  <path fill="#f4f1e8" d="M692 441c0-24 19-43 43-43h148c24 0 43 19 43 43v106H692V441z"/>
+  <path stroke="#d8e1da" stroke-width="5" d="M302 459c46 14 101 14 165 0m-158 27c46 14 101 14 165 0"/>
+  <path stroke="#bca889" stroke-width="5" d="M510 448c48 15 103 15 165 0m-156 30c48 15 103 15 165 0"/>
+  <path stroke="#d7d0c3" stroke-width="5" d="M720 461c46 14 101 14 165 0m-158 27c46 14 101 14 165 0"/>
+  <path fill="#d5b896" d="M0 658h1200v142H0z"/>
+</svg>

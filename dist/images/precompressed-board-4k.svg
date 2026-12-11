@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4096" height="3072" viewBox="0 0 3840 2880" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="200" y1="100" x2="3550" y2="2750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8fafb"/>
+      <stop offset="1" stop-color="#dce3e4"/>
+    </linearGradient>
+    <linearGradient id="board" x1="850" y1="1060" x2="2850" y2="1900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c9b99a"/>
+      <stop offset=".52" stop-color="#a18b69"/>
+      <stop offset="1" stop-color="#78664e"/>
+    </linearGradient>
+    <filter id="shadow" x="350" y="1460" width="3200" height="840" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="72"/>
+    </filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h3840v2880H0z"/>
+  <path fill="#e2e8e9" d="M0 1770h3840v1110H0z"/>
+  <ellipse cx="1930" cy="1980" fill="#5a5c54" fill-opacity=".23" filter="url(#shadow)" rx="1370" ry="155"/>
+  <path fill="#76624a" d="m790 1550 2050 0 510 290-2050 0-510-290z"/>
+  <path fill="#927b5c" d="m790 1445 2050 0 510 290-2050 0-510-290z"/>
+  <path fill="#a89170" d="m790 1340 2050 0 510 290-2050 0-510-290z"/>
+  <path fill="#806b50" d="m1300 1630 2050 0v82H1300z"/>
+  <path fill="#6b5945" d="m1300 1735 2050 0v82H1300z"/>
+  <path fill="url(#board)" d="m790 1235 2050 0 510 290-2050 0-510-290z"/>
+  <path fill="#fff" fill-opacity=".2" d="m865 1255 1945 0 420 240-1945 0-420-240z"/>
+  <path stroke="#e4d7bf" stroke-opacity=".72" stroke-width="16" d="m920 1285 1850 0"/>
+  <path fill="#b99d78" d="M0 1880h3840v1000H0z" fill-opacity=".08"/>
+</svg>

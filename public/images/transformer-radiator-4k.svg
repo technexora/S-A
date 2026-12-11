@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4096" height="3072" viewBox="0 0 3840 2880" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="250" y1="100" x2="3540" y2="2750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f7f9fa"/>
+      <stop offset="1" stop-color="#d5dde0"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="980" y1="920" x2="2950" y2="1810" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e4e9e9"/>
+      <stop offset=".36" stop-color="#aebbbc"/>
+      <stop offset=".7" stop-color="#738487"/>
+      <stop offset="1" stop-color="#c7d0d1"/>
+    </linearGradient>
+    <filter id="shadow" x="350" y="1470" width="3200" height="850" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="68"/>
+    </filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h3840v2880H0z"/>
+  <path fill="#e1e7e8" d="M0 1740h3840v1140H0z"/>
+  <ellipse cx="1930" cy="1995" fill="#4a585b" fill-opacity=".25" filter="url(#shadow)" rx="1370" ry="155"/>
+  <path fill="#55676a" d="m835 1045 2190 0 315 180-2190 0-315-180z"/>
+  <path fill="url(#steel)" d="m835 1045 2190 0v785l-2190 0v-785z"/>
+  <path fill="#87989a" d="m3025 1045 315 180v785l-315-180v-785z"/>
+  <path fill="#dce2e2" d="m835 1830 2190 0 315 180-2190 0-315-180z"/>
+  <path fill="#4f6265" d="m835 990 2190 0 315 180-2190 0-315-180z"/>
+  <path fill="#7e9193" d="M940 1130h105v630H940zm205 0h105v630h-105zm205 0h105v630h-105zm205 0h105v630h-105zm205 0h105v630h-105zm205 0h105v630h-105zm205 0h105v630h-105zm205 0h105v630h-105zm205 0h105v630h-105z"/>
+  <path stroke="#e9eeee" stroke-opacity=".85" stroke-width="22" d="M1080 1140v610m205-610v610m205-610v610m205-610v610m205-610v610m205-610v610m205-610v610m205-610v610m205-610v610"/>
+  <path fill="#394e51" d="M825 980h85v910h-85zm2210 10h85v910h-85z"/>
+  <path fill="#b46f3f" d="M770 1175h75v118H770zm2250 0h75v118h-75zM770 1640h75v118H770zm2250 0h75v118h-75z"/>
+  <path fill="#d29a68" d="M778 1188h58v92h-58zm2250 0h58v92h-58zM778 1653h58v92h-58zm2250 0h58v92h-58z"/>
+  <path fill="#53686b" d="M1050 2000h82v178h-82zm1860 0h82v178h-82z"/>
+  <path stroke="#fff" stroke-opacity=".38" stroke-width="16" d="m890 1075 2110 0"/>
+</svg>

@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    background-color: #f8fafc;
+    color: #0a1628;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .glass-nav {
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid rgba(203, 213, 225, 0.8);
+    box-shadow: 0 4px 18px rgba(10, 22, 40, 0.045);
+  }
+
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    box-shadow: 0 8px 32px rgba(10, 22, 40, 0.08);
+  }
+
+  .glass-dark {
+    background: rgba(10, 22, 40, 0.68);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  .corporate-container {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-royal-600 px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-royal-700 hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-royal-500 focus-visible:ring-offset-2 active:scale-[0.99];
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-silver-300 bg-white/90 px-6 py-3.5 text-sm font-semibold text-navy-900 shadow-sm backdrop-blur transition-all duration-200 hover:border-royal-600/40 hover:bg-white hover:text-royal-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-royal-500 focus-visible:ring-offset-2;
+  }
+
+  .btn-glass-light {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-white/25 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-md transition-all duration-200 hover:border-cyan-400/50 hover:bg-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-background-swiper .swiper-pagination {
+  bottom: 24px !important;
+  left: 50% !important;
+  width: auto !important;
+  margin-left: 0;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.hero-background-swiper .swiper-pagination-bullet {
+  width: 28px;
+  height: 3px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.45) !important;
+  opacity: 1 !important;
+  transition: width 0.25s ease, background 0.25s ease;
+}
+
+.hero-background-swiper .swiper-pagination-bullet-active {
+  width: 48px;
+  background: #22d3ee !important;
+}
+
+@keyframes clientele-scroll-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes clientele-scroll-right {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.client-marquee-track {
+  display: flex;
+  width: max-content;
+}
+
+.client-marquee-group {
+  display: flex;
+  flex: none;
+  gap: 1rem;
+  padding-right: 1rem;
+}
+
+.client-marquee-track--left {
+  animation: clientele-scroll-left 32s linear infinite;
+}
+
+.client-marquee-track--right {
+  animation: clientele-scroll-right 38s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .client-marquee-track--left,
+  .client-marquee-track--right {
+    animation: none;
+    transform: none;
+  }
+}
+
+/* Swiper subtle corporate customization */
+.swiper-pagination-bullet {
+  background: #94a3b8 !important;
+  opacity: 0.6 !important;
+}
+.swiper-pagination-bullet-active {
+  background: #1d4ed8 !important;
+  opacity: 1 !important;
+}
