@@ -255,7 +255,7 @@ export default function Home() {
               Our Companies
             </span>
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-navy-900 sm:text-4xl">
-              Three Dedicated Divisions Under S&amp;A Sanergy
+              Three Dedicated Divisions Under S&amp;A Synergy
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-silver-500 sm:text-base">
               Select a company below to inspect its specialized business profile or browse its exclusive, strictly separated product catalog.
