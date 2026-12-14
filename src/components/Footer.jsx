@@ -16,7 +16,7 @@ export default function Footer() {
         <div className="grid gap-x-8 gap-y-8 md:grid-cols-2 lg:grid-cols-12 lg:gap-x-5">
           {/* Column 1: Company Introduction */}
           <div className="order-1 space-y-4 lg:col-span-3">
-            <Link to="/" aria-label="S&A Sanergy Home">
+            <Link to="/" aria-label="S&A Synergy Home">
               <BrandLogo dark />
             </Link>
             <p className="max-w-sm text-sm leading-6 text-silver-300">
@@ -170,9 +170,9 @@ export default function Footer() {
 
         {/* Bottom Copyright Bar */}
         <div className="mt-8 flex flex-col items-center justify-between gap-2 border-t border-white/10 pt-5 text-xs text-silver-400 sm:flex-row sm:gap-4">
-          <p>&copy; {year} S&amp;A Sanergy Corporate Group. All rights reserved.</p>
+          <p>&copy; {year} S&amp;A Synergy Corporate Group. All rights reserved.</p>
           <p className="text-center sm:text-right">
-            Unified Business Identity · S&amp;A Sanergy · S&amp;A Marketing · Advay Bharat Enterprises
+            Unified Business Identity · S&amp;A Synergy · S&amp;A Marketing · Advay Bharat Enterprises
           </p>
         </div>
       </div>

@@ -14,7 +14,7 @@ export default function Contact() {
   return (
     <>
       <Helmet>
-        <title>Contact Us | S&amp;A Sanergy Corporate Group</title>
+        <title>Contact Us | S&amp;A Synergy Corporate Group</title>
         <meta
           name="description"
           content="Contact S&A Synergy, S&A Marketing, or Advay Bharat Enterprises for product enquiries and business quotes."
@@ -28,7 +28,7 @@ export default function Contact() {
             Contact &amp; B2B Enquiries
           </span>
           <h1 className="font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
-            Connect With S&amp;A Sanergy
+            Connect With S&amp;A Synergy
           </h1>
           <p className="text-base leading-relaxed text-silver-200 sm:text-lg">
             Reach out for product catalogues, bulk order quotations, technical specifications, or division-specific enquiries.
@@ -98,7 +98,7 @@ export default function Contact() {
 
               <a
                 href={`https://wa.me/${GROUP_INFO.primaryWhatsapp}?text=${encodeURIComponent(
-                  'Hello S&A Sanergy / Advay Bharat Enterprises, I have a business enquiry.'
+                  'Hello S&A Synergy / Advay Bharat Enterprises, I have a business enquiry.'
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"

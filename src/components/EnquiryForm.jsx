@@ -127,7 +127,7 @@ export default function EnquiryForm({
 
   const buildWhatsappUrl = (data = formData) => {
     const lines = [
-      `Hello S&A Sanergy Team (${intent === 'quote' ? 'Quote Request' : 'Business Enquiry'}),`,
+      `Hello S&A Synergy Team (${intent === 'quote' ? 'Quote Request' : 'Business Enquiry'}),`,
       `Name: ${data.name || '-'}`,
       `Business: ${data.companyName || '-'}`,
       `Phone: ${data.phone || '-'}`,

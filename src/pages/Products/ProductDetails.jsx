@@ -44,7 +44,7 @@ export default function ProductDetails() {
     <>
       <Helmet>
         <title>
-          {product.name} | {company.name} | S&amp;A Sanergy
+          {product.name} | {company.name} | S&amp;A Synergy
         </title>
         <meta name="description" content={product.shortDescription} />
       </Helmet>

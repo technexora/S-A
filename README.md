@@ -1,10 +1,10 @@
-# S&A Sanergy — Multi-Company Corporate Website
+# S&A Synergy — Multi-Company Corporate Website
 
 A modern, responsive, multi-page corporate web application built with React, Vite, Tailwind CSS, React Router DOM, Framer Motion, Swiper.js, Lucide React, and React Helmet Async.
 
 ## Divisions Represented
 
-1. **S&A Sanergy** (`/products/sanergy`, `/companies/sanergy`) — Plastic Products and Related Products (Plastic Dustbins, Household Plastic Products, Commercial & Industrial Dustbins, Plastic Storage Products, Other Plastic Products).
+1. **S&A Synergy** (`/products/sanergy`, `/companies/sanergy`) — Plastic Products and Related Products (Plastic Dustbins, Household Plastic Products, Commercial & Industrial Dustbins, Plastic Storage Products, Other Plastic Products).
 2. **S&A Marketing · Advay Bharat Enterprises** (`/products/marketing`, `/companies/marketing`) — Transformer Accessories, Hardware Products, Electrical Goods.
 3. **S&A Third Company** (`/products/third-company`, `/companies/third-company`) — Structured with editable placeholders until final division details are provided.
 
@@ -24,7 +24,7 @@ npm run build
 ## Updating Data & Placeholders
 
 - **Companies & Group Details**: Edit `src/data/companies.js`
-- **S&A Sanergy Products**: Edit `src/data/sanergyProducts.js`
+- **S&A Synergy Products**: Edit `src/data/sanergyProducts.js`
 - **S&A Marketing Products**: Edit `src/data/marketingProducts.js`
 - **S&A Third Company Products**: Edit `src/data/thirdCompanyProducts.js`
 

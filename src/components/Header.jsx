@@ -193,10 +193,10 @@ export default function Header() {
 
   return (
     <header className="glass-nav sticky top-0 z-50 w-full transition-all">
-      <div className="mx-auto w-full px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16">
-        <div className="mx-auto flex h-[76px] max-w-[1800px] items-center gap-6">
-          <Link to="/" aria-label="S&A Sanergy Home" className="shrink-0">
-            <BrandLogo />
+      <div className="mx-auto w-full px-3 sm:px-6 lg:px-8 xl:px-12 2xl:px-16">
+        <div className="mx-auto flex h-16 max-w-[1800px] items-center gap-3 sm:h-[76px] sm:gap-6">
+          <Link to="/" aria-label="S&A Synergy Home" className="shrink-0">
+            <BrandLogo size="sm" />
           </Link>
           <ProductSearch
             value={searchQuery}
@@ -234,7 +234,7 @@ export default function Header() {
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-silver-200 bg-white/80 text-navy-900 transition hover:bg-silver-100 lg:hidden"
+            className="ml-auto inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-silver-200 bg-white/80 text-navy-900 transition hover:bg-silver-100 lg:hidden"
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={mobileOpen}
           >

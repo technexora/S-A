@@ -27,7 +27,7 @@ export default function CompanyDetails() {
   return (
     <>
       <Helmet>
-        <title>{company.name} | Company Profile | S&amp;A Sanergy</title>
+        <title>{company.name} | Company Profile | S&amp;A Synergy</title>
         <meta name="description" content={company.shortDescription} />
       </Helmet>
 

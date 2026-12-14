@@ -1,16 +1,16 @@
 import { MEDIA } from '../assets/media';
 
 export const GROUP_INFO = {
-  name: 'S&A Sanergy',
+  name: 'S&A Synergy',
   tagline: 'Quality Products. Trusted Businesses. Better Future.',
   shortIntro:
-    'S&A Sanergy brings together three business divisions across fibre glass and transformer products, industrial supplies, and home textiles.',
+    'S&A Synergy brings together three business divisions across fibre glass and transformer products, industrial supplies, and home textiles.',
   primaryWhatsapp: '918799726122',
   // Placeholder group headquarters details (replace with verified group HQ details when ready)
   headquarters: {
     email: '[Placeholder: corporate@sasanergy.com]',
     phone: '[Placeholder: +91 XXXXX XXXXX]',
-    address: '[Placeholder: S&A Sanergy Group Corporate Office Address]',
+    address: '[Placeholder: S&A Synergy Group Corporate Office Address]',
   },
 };
 
@@ -58,7 +58,7 @@ export const COMPANIES = [
     contact: {
       mobile: '[Placeholder: +91 XXXXX XXXXX]',
       email: '[Placeholder: sanergy@sasanergy.com]',
-      address: '[Placeholder: S&A Sanergy Manufacturing & Supply Address]',
+      address: '[Placeholder: S&A Synergy Manufacturing & Supply Address]',
     },
     isPlaceholder: false,
   },

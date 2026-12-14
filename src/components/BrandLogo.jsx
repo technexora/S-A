@@ -1,7 +1,7 @@
 import React from 'react';
 
 /**
- * Clean geometric SVG corporate emblem for S&A Sanergy Group and its three divisions.
+ * Clean geometric SVG corporate emblem for S&A Synergy Group and its three divisions.
  */
 export default function BrandLogo({ variant = 'group', dark = false, size = 'md' }) {
   const sizes = {
@@ -20,7 +20,7 @@ export default function BrandLogo({ variant = 'group', dark = false, size = 'md'
   const theme = accentMap[variant] || accentMap.group;
 
   return (
-    <div className="inline-flex items-center gap-3 select-none">
+    <div className="inline-flex min-w-0 items-center gap-2 select-none sm:gap-3">
       <div
         className={`${sizes[size] || sizes.md} relative flex items-center justify-center rounded-xl bg-gradient-to-br from-navy-900 via-royal-700 to-royal-500 shadow-sm ring-1 ring-white/20`}
       >
@@ -47,11 +47,11 @@ export default function BrandLogo({ variant = 'group', dark = false, size = 'md'
       </div>
       <div className="leading-tight">
         <span
-          className={`block font-display text-base font-bold tracking-tight ${
+          className={`block whitespace-nowrap font-display text-[14px] font-bold tracking-tight sm:text-base ${
             dark ? 'text-white' : 'text-navy-900'
           }`}
         >
-          S&amp;A <span className={dark ? 'text-cyan-400' : 'text-royal-600'}>Sanergy</span>
+          S&amp;A <span className={dark ? 'text-cyan-400' : 'text-royal-600'}>Synergy</span>
         </span>
         <span
           className={`block text-[10px] font-semibold uppercase tracking-[0.18em] ${

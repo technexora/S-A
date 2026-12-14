@@ -7,7 +7,7 @@ export default function NotFound() {
   return (
     <>
       <Helmet>
-        <title>Page Not Found | S&amp;A Sanergy</title>
+        <title>Page Not Found | S&amp;A Synergy</title>
       </Helmet>
 
       <section className="py-24 sm:py-32 bg-silver-50">
@@ -20,7 +20,7 @@ export default function NotFound() {
               Page Not Found
             </h1>
             <p className="text-sm leading-relaxed text-silver-500">
-              The page or product entry you requested could not be found. Return to the S&amp;A Sanergy homepage or explore our three company divisions.
+              The page or product entry you requested could not be found. Return to the S&amp;A Synergy homepage or explore our three company divisions.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
               <Link to="/" className="btn-primary py-2.5 px-5 text-xs">

@@ -32,10 +32,10 @@ export default function About() {
   return (
     <>
       <Helmet>
-        <title>About Us | S&amp;A Sanergy Corporate Group</title>
+        <title>About Us | S&amp;A Synergy Corporate Group</title>
         <meta
           name="description"
-          content="Learn about S&A Sanergy's corporate overview, vision, mission, core values, and three unified business divisions."
+          content="Learn about S&A Synergy's corporate overview, vision, mission, core values, and three unified business divisions."
         />
       </Helmet>
 
@@ -53,7 +53,7 @@ export default function About() {
                 Corporate Profile
               </span>
               <h1 className="mt-2 font-display text-3xl font-bold tracking-tight sm:text-4xl">
-                About S&amp;A Sanergy
+                About S&amp;A Synergy
               </h1>
             </div>
             <p className="max-w-xl text-sm leading-relaxed text-silver-200">
@@ -76,7 +76,7 @@ export default function About() {
             <div className="mt-6 h-[3px] w-12 rounded-full bg-royal-600" />
 
             <p className="mt-6 text-[15px] leading-7 text-silver-500 sm:text-base">
-              S&amp;A Sanergy is a unified corporate group connecting three focused business divisions across fibre glass and transformer products, industrial supplies, and home textiles. Our structure gives every division a clear identity while maintaining one consistent standard of service, accountability, and commercial responsiveness.
+              S&amp;A Synergy is a unified corporate group connecting three focused business divisions across fibre glass and transformer products, industrial supplies, and home textiles. Our structure gives every division a clear identity while maintaining one consistent standard of service, accountability, and commercial responsiveness.
             </p>
 
             <div className="mt-8 grid gap-5 sm:grid-cols-2">

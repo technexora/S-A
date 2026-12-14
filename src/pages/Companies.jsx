@@ -19,7 +19,7 @@ export default function Companies() {
   return (
     <>
       <Helmet>
-        <title>Our Companies | S&amp;A Sanergy Group Divisions</title>
+        <title>Our Companies | S&amp;A Synergy Group Divisions</title>
         <meta
           name="description"
           content="Explore S&A Synergy's fibre glass and transformer products, S&A Marketing's industrial supplies, and Advay Bharat Enterprises' COZIANA COMFORT home textiles."
@@ -38,7 +38,7 @@ export default function Companies() {
             Our Three Group Companies
           </h1>
           <p className="max-w-3xl text-base leading-7 text-silver-200 sm:text-lg">
-            Each company within the S&amp;A Sanergy group maintains its own dedicated domain, product catalog, and commercial profile.
+            Each company within the S&amp;A Synergy group maintains its own dedicated domain, product catalog, and commercial profile.
           </p>
         </div>
       </section>

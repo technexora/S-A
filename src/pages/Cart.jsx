@@ -37,10 +37,10 @@ export default function Cart() {
   return (
     <>
       <Helmet>
-        <title>Shopping Cart | S&amp;A Sanergy</title>
+        <title>Shopping Cart | S&amp;A Synergy</title>
         <meta
           name="description"
-          content="Review products in your S&A Sanergy cart, adjust quantities, and request a quotation."
+          content="Review products in your S&A Synergy cart, adjust quantities, and request a quotation."
         />
       </Helmet>
 

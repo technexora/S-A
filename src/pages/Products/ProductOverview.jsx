@@ -7,7 +7,7 @@ export default function ProductOverview() {
   return (
     <>
       <Helmet>
-        <title>Product Divisions | S&amp;A Sanergy</title>
+        <title>Product Divisions | S&amp;A Synergy</title>
         <meta
           name="description"
           content="Browse product catalogs for S&A Synergy, S&A Marketing, and Advay Bharat Enterprises."

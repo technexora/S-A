@@ -119,10 +119,10 @@ export default function Home() {
   return (
     <>
       <Helmet>
-        <title>S&amp;A Sanergy | Quality Products. Trusted Businesses. Better Future.</title>
+        <title>S&amp;A Synergy | Quality Products. Trusted Businesses. Better Future.</title>
         <meta
           name="description"
-          content="S&A Sanergy Group brings together S&A Synergy fibre glass and transformer products, S&A Marketing industrial supplies, and Advay Bharat Enterprises home textiles."
+          content="S&A Synergy Group brings together S&A Synergy fibre glass and transformer products, S&A Marketing industrial supplies, and Advay Bharat Enterprises home textiles."
         />
       </Helmet>
 
@@ -149,7 +149,7 @@ export default function Home() {
                 One Group. Three Focused Business Divisions.
               </h2>
               <p className="mt-5 max-w-xl text-[15px] leading-7 text-silver-500 sm:text-base">
-                S&amp;A Sanergy brings together fibre glass and transformer products, industrial supplies, and home textiles. Each division serves its market with clear accountability and dependable business support.
+                S&amp;A Synergy brings together fibre glass and transformer products, industrial supplies, and home textiles. Each division serves its market with clear accountability and dependable business support.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link to="/about" className="btn-secondary py-3 px-5">
