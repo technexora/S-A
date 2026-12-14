@@ -14,6 +14,8 @@ const entries = [
   { name: 'Fiber Glass Stud', category: 'Electrical Insulation', image: MEDIA.prodHardwareElectrical },
   { name: 'Fiber Glass Nut', category: 'Electrical Insulation', image: MEDIA.prodHardwareElectrical },
   { name: 'Fiber Glass Tube', category: 'Electrical Insulation', image: MEDIA.prodFiberGlassTubes },
+  { name: 'Fiber Glass Sleeve', category: 'Electrical Insulation', image: MEDIA.prodFiberGlassTubes },
+  { name: 'Bakelite Tube', category: 'Electrical Insulation', image: MEDIA.prodFiberGlassTubes },
   ...MEDIA.prodEpoxyInsulatorVariants.map((image, index) => ({
     name: `Epoxy Insulator - Type ${String(index + 1).padStart(2, '0')}`,
     category: 'Electrical Insulation',
@@ -37,6 +39,7 @@ const entries = [
   })),
   { name: 'Pre Compressed Board', category: 'Electrical Insulation', image: MEDIA.prodPrecompressedBoard },
   { name: 'Insulating Paper', category: 'Electrical Insulation', image: MEDIA.prodInsulatingPaper },
+  { name: 'Cork Sheet', category: 'Electrical Insulation', image: MEDIA.prodInsulatingPaper },
 ];
 
 export const SANERGY_PRODUCTS = createCatalogProducts('sanergy', 'S&A Synergy', entries);
