@@ -31,15 +31,23 @@ function readCart() {
 }
 
 export function CartProvider({ children }) {
-  const [items, setItems] = useState(readCart);
+  const [items, setItems] = useState([]);
+  const [hasLoadedCart, setHasLoadedCart] = useState(false);
 
   useEffect(() => {
+    setItems(readCart());
+    setHasLoadedCart(true);
+  }, []);
+
+  useEffect(() => {
+    if (!hasLoadedCart) return;
+
     try {
       window.localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(items));
     } catch (error) {
       console.error('Unable to save the cart to local storage.', error);
     }
-  }, [items]);
+  }, [items, hasLoadedCart]);
 
   const addToCart = useCallback((product) => {
     const id = getProductKey(product);

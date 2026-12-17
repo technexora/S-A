@@ -21,6 +21,8 @@ Build for production:
 npm run build
 ```
 
+The production build prerenders each public route and product detail page into `dist/`, and generates `sitemap.xml` and `llms.txt` from the product data. Deploy the full `dist/` directory so crawlers can read the rendered page content without running JavaScript.
+
 ## Updating Data & Placeholders
 
 - **Companies & Group Details**: Edit `src/data/companies.js`

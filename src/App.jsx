@@ -1,16 +1,16 @@
 import React from 'react';
-import { BrowserRouter, useLocation } from 'react-router-dom';
-import { Helmet, HelmetProvider } from 'react-helmet-async';
+import { useLocation } from 'react-router-dom';
+import { Helmet } from 'react-helmet-async';
 
 import ScrollToTop from './components/ScrollToTop';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import AppRoutes from './routes/AppRoutes';
-import { CartProvider } from './context/CartContext';
 
 function RouteSeo() {
   const { pathname } = useLocation();
-  const canonicalUrl = `https://snasynergy.in${pathname === '/' ? '/' : pathname}`;
+  const canonicalPath = pathname === '/' || pathname.endsWith('/') ? pathname : `${pathname}/`;
+  const canonicalUrl = `https://snasynergy.in${canonicalPath}`;
 
   return (
     <Helmet>
@@ -22,20 +22,16 @@ function RouteSeo() {
 
 export default function App() {
   return (
-    <HelmetProvider>
-      <BrowserRouter>
-        <CartProvider>
-          <RouteSeo />
-          <ScrollToTop />
-          <div className="flex min-h-screen flex-col bg-silver-50 text-navy-900">
-            <Header />
-            <main className="flex-1">
-              <AppRoutes />
-            </main>
-            <Footer />
-          </div>
-        </CartProvider>
-      </BrowserRouter>
-    </HelmetProvider>
+    <>
+      <RouteSeo />
+      <ScrollToTop />
+      <div className="flex min-h-screen flex-col bg-silver-50 text-navy-900">
+        <Header />
+        <main className="flex-1">
+          <AppRoutes />
+        </main>
+        <Footer />
+      </div>
+    </>
   );
 }

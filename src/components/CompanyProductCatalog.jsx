@@ -19,15 +19,11 @@ export default function CompanyProductCatalog({
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [searchQuery, setSearchQuery] = useState(searchFromUrl);
   const [sortBy, setSortBy] = useState('featured');
-  const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
     setSelectedCategory('All');
     setSearchQuery(searchFromUrl);
     setSortBy('featured');
-    setIsLoading(true);
-    const timer = setTimeout(() => setIsLoading(false), 180);
-    return () => clearTimeout(timer);
   }, [company.slug, searchFromUrl]);
 
   const filteredProducts = useMemo(() => {
@@ -129,20 +125,7 @@ export default function CompanyProductCatalog({
             totalCount={filteredProducts.length}
           />
 
-          {isLoading ? (
-            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
-              {Array.from({ length: 8 }, (_, index) => (
-                <div
-                  key={index}
-                  className="overflow-hidden rounded-2xl border border-silver-200 bg-white p-3"
-                >
-                  <div className="aspect-[4/3] animate-pulse rounded-xl bg-silver-100" />
-                  <div className="mt-4 h-5 w-3/4 animate-pulse rounded bg-silver-100" />
-                  <div className="mt-3 h-9 animate-pulse rounded-lg bg-silver-100" />
-                </div>
-              ))}
-            </div>
-          ) : filteredProducts.length === 0 ? (
+          {filteredProducts.length === 0 ? (
             <div className="mx-auto max-w-xl rounded-3xl border border-silver-200 bg-white p-10 text-center shadow-sm">
               <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-royal-600/10 text-royal-600">
                 <PackageSearch className="h-7 w-7" />
