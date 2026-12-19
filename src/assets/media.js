@@ -43,6 +43,7 @@ export const MEDIA = {
   prodInsulatingPaper: '/images/insulating-paper-4k.svg',
   prodTransformer: '/images/prod-transformer.jpg',
   prodHardwareElectrical: '/images/prod-hardware-electrical.jpg',
+  heroMarketingElectrical: '/images/hero-marketing-electrical.jpg',
   homeTextiles: '/images/home-textiles.svg',
   homeTextilesHero: '/images/home-textiles-hero-3d.svg',
   homeTextilePillows: '/images/home-textiles-pillows.svg',

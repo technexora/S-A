@@ -21,6 +21,27 @@ import { COMPANIES } from '../data/companies';
 
 const SEARCHABLE_PRODUCTS = [...SANERGY_PRODUCTS, ...MARKETING_PRODUCTS];
 const MARKETING_CONTACT = COMPANIES.find((company) => company.slug === 'marketing')?.contact;
+const PRODUCT_VARIANT_SUFFIX = /\s*-\s*(?:Type\s+\d+|Yellow|White|Red|Green)$/i;
+
+function getProductMenuItems(company) {
+  const items = new Map();
+
+  company.products.forEach((product) => {
+    const name = product.name.replace(PRODUCT_VARIANT_SUFFIX, '').trim();
+    if (items.has(name)) return;
+
+    const isVariant = name !== product.name;
+    items.set(name, {
+      id: product.id,
+      name,
+      to: isVariant
+        ? `${company.to}?search=${encodeURIComponent(name)}`
+        : `/products/${product.companySlug}/${product.slug}`,
+    });
+  });
+
+  return [...items.values()];
+}
 
 function ProductSearch({ value, onChange, onSubmit, className = '' }) {
   return (
@@ -51,7 +72,7 @@ function ProductSearch({ value, onChange, onSubmit, className = '' }) {
 const PRODUCT_COMPANIES = [
   {
     name: 'S&A Synergy',
-    subtitle: 'Electrical & Transformer Products',
+    subtitle: 'Fibre Glass & Transformer Products',
     to: '/products/sanergy',
     icon: Layers,
     products: SANERGY_PRODUCTS,
@@ -77,6 +98,8 @@ function ProductCatalogGroups() {
     <div className="grid max-h-[min(58vh,30rem)] grid-cols-1 gap-3 overflow-y-auto pr-1 sm:grid-cols-2 lg:grid-cols-3">
       {PRODUCT_COMPANIES.map((company) => {
         const Icon = company.icon;
+        const menuProducts = getProductMenuItems(company);
+
         return (
           <section
             key={company.to}
@@ -97,11 +120,11 @@ function ProductCatalogGroups() {
               </span>
             </div>
             <ul className="mt-3 max-h-40 flex-1 space-y-1 overflow-y-auto pr-1">
-              {company.products.length ? (
-                company.products.map((product) => (
+              {menuProducts.length ? (
+                menuProducts.map((product) => (
                   <li key={product.id}>
                     <Link
-                      to={`/products/${product.companySlug}/${product.slug}`}
+                      to={product.to}
                       className="group/link flex items-center justify-between gap-2 rounded-lg px-2 py-1.5 text-[11px] leading-4 text-slate-300 transition hover:bg-cyan-300/10 hover:text-cyan-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300"
                     >
                       <span className="min-w-0 break-words">{product.name}</span>

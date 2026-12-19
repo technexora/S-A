@@ -12,6 +12,7 @@ import { MEDIA } from '../assets/media';
 const HERO_SLIDES = [
   {
     image: MEDIA.prodTransformer,
+    imageFit: 'cover',
     label: 'S&A Synergy · Fibre Glass & Insulation',
     title: 'Electrical Insulation',
     accent: 'Components',
@@ -24,7 +25,7 @@ const HERO_SLIDES = [
     theme: 'dark',
   },
   {
-    image: MEDIA.prodHardwareElectrical,
+    image: MEDIA.heroMarketingElectrical,
     label: 'S&A Marketing · Industrial Supplies',
     title: 'Hardware &',
     accent: 'Electrical Supplies',
@@ -57,46 +58,12 @@ export default function Hero() {
 
   return (
     <section
-      className="relative min-h-[620px] overflow-hidden bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 text-white transition-colors duration-700"
+      className="relative isolate min-h-[620px] overflow-hidden bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 text-white xl:min-h-[540px]"
     >
-      <div className="absolute inset-0 z-0">
-        <Swiper
-          modules={[Autoplay, EffectFade, Pagination]}
-          effect="fade"
-          fadeEffect={{ crossFade: true }}
-          speed={900}
-          autoplay={{ delay: 5200, disableOnInteraction: false }}
-          pagination={{ clickable: true }}
-          loop
-          onSlideChange={(instance) => {
-            setActiveSlide(instance.realIndex);
-          }}
-          className="h-full w-full hero-background-swiper xl:ml-auto xl:mr-0 xl:w-[54%]"
-        >
-          {HERO_SLIDES.map((item) => (
-            <SwiperSlide key={item.image} className="bg-navy-950">
-              <img
-                src={item.image}
-                alt=""
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0 hidden h-full w-full scale-110 object-cover opacity-80 blur-3xl xl:block"
-              />
-              <img
-                src={item.image}
-                alt={item.label}
-                className="relative z-10 h-full w-full object-contain object-center opacity-100 md:object-right 2xl:object-cover 2xl:object-[center_45%]"
-              />
-            </SwiperSlide>
-          ))}
-        </Swiper>
-        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-full bg-gradient-to-r from-navy-950/80 via-navy-950/35 to-transparent xl:w-[46%]" />
-        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-full bg-gradient-to-t from-navy-950/20 via-transparent to-transparent xl:w-[46%]" />
-      </div>
-
       <div className="pointer-events-none absolute right-0 top-0 h-40 w-40 rounded-full bg-royal-500/20 blur-3xl" />
 
-      <div className="corporate-container relative z-10 py-16 sm:py-20 lg:py-24">
-        <div className="grid items-center gap-10 xl:grid-cols-12">
+      <div className="corporate-container relative z-10 py-12 sm:py-16 xl:min-h-[540px] xl:py-0">
+        <div className="grid items-center xl:min-h-[540px] xl:grid-cols-12">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -161,6 +128,31 @@ export default function Hero() {
         </div>
       </div>
 
+      <Swiper
+        modules={[Autoplay, EffectFade, Pagination]}
+        effect="fade"
+        fadeEffect={{ crossFade: true }}
+        speed={900}
+        autoplay={{ delay: 5200, disableOnInteraction: false }}
+        pagination={{ clickable: true }}
+        loop
+        onSlideChange={(instance) => {
+          setActiveSlide(instance.realIndex);
+        }}
+        className="hero-background-swiper relative mx-auto aspect-video w-[calc(100%-2rem)] overflow-hidden rounded-2xl bg-[#e2e5e4] shadow-glass-lg xl:absolute xl:inset-y-0 xl:right-0 xl:mx-0 xl:aspect-auto xl:h-full xl:w-[53%] xl:rounded-none xl:shadow-none"
+      >
+        {HERO_SLIDES.map((item) => (
+          <SwiperSlide key={item.image} className="bg-[#e2e5e4]">
+            <img
+              src={item.image}
+              alt={item.label}
+              className={`h-full w-full ${
+                item.imageFit === 'cover' ? 'object-cover' : 'object-contain'
+              }`}
+            />
+          </SwiperSlide>
+        ))}
+      </Swiper>
     </section>
   );
 }
