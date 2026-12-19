@@ -16,7 +16,6 @@ import {
 import Hero from '../components/Hero';
 import CompanyCard from '../components/CompanyCard';
 import ProductCard from '../components/ProductCard';
-import ClienteleMarquee from '../components/ClienteleMarquee';
 import { COMPANIES } from '../data/companies';
 import { SANERGY_PRODUCTS } from '../data/sanergyProducts';
 import { MARKETING_PRODUCTS } from '../data/marketingProducts';
@@ -347,26 +346,6 @@ export default function Home() {
               <FeaturedCollectionCard company={HOME_TEXTILE_COMPANY} />
             )}
           </div>
-        </div>
-      </section>
-
-      {/* 6. Clientele */}
-      <section className="overflow-hidden border-t border-silver-200/80 bg-white pt-12 pb-8 sm:pt-16 sm:pb-10">
-        <div className="corporate-container">
-          <div className="mx-auto max-w-3xl text-center">
-            <span className="inline-flex items-center rounded-full border border-royal-600/15 bg-royal-600/[0.06] px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.12em] text-royal-700">
-              Our Network
-            </span>
-            <h2 className="mt-4 font-display text-3xl font-extrabold tracking-tight text-navy-900 sm:text-4xl">
-              Trusted by Leading Organizations
-            </h2>
-            <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-silver-500 sm:text-base">
-              We value the relationships we have built across the electrical, energy, and industrial sectors.
-            </p>
-          </div>
-        </div>
-        <div className="mt-10 w-full">
-          <ClienteleMarquee />
         </div>
       </section>
 
