@@ -10,12 +10,12 @@ export default function ProductCard({ product, showCompanyBadge = true, compact 
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-3xl border border-silver-200/90 bg-white shadow-glass transition-all duration-300 hover:-translate-y-1 hover:border-royal-500/30 hover:shadow-card-hover">
       {/* Product Image */}
-      <Link to={detailsUrl} className="relative aspect-[16/9] overflow-hidden bg-silver-100">
+      <Link to={detailsUrl} className="relative aspect-[16/10] overflow-hidden bg-white">
         <img
           src={product.image}
           alt={product.name}
           loading="lazy"
-          className="h-full w-full object-cover object-[center_65%] transition-transform duration-500 group-hover:scale-105"
+          className="h-full w-full object-contain p-2"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-navy-950/25 via-transparent to-navy-950/10" />
         <div className="absolute left-4 top-4 flex flex-wrap gap-2">

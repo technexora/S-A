@@ -85,14 +85,14 @@ export default function ProductDetails() {
                   modules={[Pagination, Thumbs]}
                   pagination={{ clickable: true }}
                   onSlideChange={(swiper) => setActiveImageIndex(swiper.activeIndex)}
-                  className="aspect-[4/3] w-full overflow-hidden rounded-2xl bg-silver-100"
+                  className="aspect-[16/10] w-full overflow-hidden rounded-2xl bg-white"
                 >
                   {images.map((imgSrc, idx) => (
                     <SwiperSlide key={`${imgSrc}-${idx}`}>
                       <img
                         src={imgSrc}
                         alt={`${product.name} view ${idx + 1}`}
-                        className="h-full w-full object-cover"
+                        className="h-full w-full object-contain p-4 sm:p-6"
                       />
                     </SwiperSlide>
                   ))}
@@ -113,7 +113,7 @@ export default function ProductDetails() {
                       <img
                         src={imgSrc}
                         alt={`${product.name} thumbnail ${idx + 1}`}
-                        className="aspect-[4/3] w-full rounded-xl object-cover"
+                        className="aspect-[4/3] w-full rounded-xl object-contain p-1"
                       />
                     </div>
                   ))}

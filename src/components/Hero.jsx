@@ -11,34 +11,22 @@ import { MEDIA } from '../assets/media';
 
 const HERO_SLIDES = [
   {
-    image: MEDIA.prodTransformer,
-    imageFit: 'cover',
+    image: MEDIA.heroSanergyElectrical,
+    imageAspect: 'aspect-[8/5]',
     label: 'S&A Synergy · Fibre Glass & Insulation',
-    title: 'Electrical Insulation',
-    accent: 'Components',
+    title: 'Electrical Insulation &',
+    accent: 'Transformer Components',
     end: '',
     description:
-      'Explore fibre glass, epoxy insulation, and transformer components from the S&A Synergy product range.',
-    primaryRoute: '/products/sanergy/fiber-glass-sheet',
+      'Browse fibre glass sheets, epoxy insulators, bushings, and transformer components from the S&A Synergy range.',
+    primaryRoute: '/products/sanergy?search=Fiber%20Glass%20Sheet',
     secondaryRoute: '/products/sanergy',
     secondaryLabel: 'Browse Synergy Catalog',
     theme: 'dark',
   },
   {
-    image: MEDIA.heroMarketingElectrical,
-    label: 'S&A Marketing · Industrial Supplies',
-    title: 'Hardware &',
-    accent: 'Electrical Supplies',
-    end: '',
-    description:
-      'Browse industrial hardware, safety material, protective covers, and electrical products for business enquiries.',
-    primaryRoute: '/products/marketing/nut-bolt-and-stud-all-categories',
-    secondaryRoute: '/products/marketing',
-    secondaryLabel: 'Browse Marketing Catalog',
-    theme: 'dark',
-  },
-  {
     image: MEDIA.homeTextilesHero,
+    imageAspect: 'aspect-[8/5]',
     label: 'Advay Bharat Enterprises · COZIANA COMFORT',
     title: 'Comfort for',
     accent: 'Everyday Living',
@@ -55,78 +43,82 @@ const HERO_SLIDES = [
 export default function Hero() {
   const [activeSlide, setActiveSlide] = useState(0);
   const slide = HERO_SLIDES[activeSlide];
+  const isFullBleedSlide = activeSlide === 0;
 
   return (
     <section
-      className="relative isolate min-h-[620px] overflow-hidden bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 text-white xl:min-h-[540px]"
+      className={`relative isolate overflow-hidden text-white ${
+        isFullBleedSlide
+          ? 'h-[360px] sm:h-[420px] md:h-[500px] xl:h-auto xl:aspect-[2450/768]'
+          : 'bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 xl:grid xl:grid-cols-2'
+      }`}
     >
-      <div className="pointer-events-none absolute right-0 top-0 h-40 w-40 rounded-full bg-royal-500/20 blur-3xl" />
-
-      <div className="corporate-container relative z-10 py-12 sm:py-16 xl:min-h-[540px] xl:py-0">
-        <div className="grid items-center xl:min-h-[540px] xl:grid-cols-12">
+      {!isFullBleedSlide && (
+        <div className="relative flex items-center px-4 py-12 sm:px-6 sm:py-16 lg:px-12 xl:px-12 xl:py-8">
+          <div className="pointer-events-none absolute right-0 top-0 h-40 w-40 rounded-full bg-royal-500/20 blur-3xl" />
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: 'easeOut' }}
-            className="space-y-7 xl:col-span-6"
+            className="relative z-10 space-y-7 xl:space-y-3"
           >
-            <div className={`inline-flex items-center gap-2.5 rounded-full px-4 py-2 text-xs font-bold uppercase tracking-[0.14em] backdrop-blur-md ${
-              slide.theme === 'light'
-                ? 'border border-royal-600/20 bg-white/85 text-royal-700'
-                : 'border border-cyan-400/35 bg-navy-950/55 text-cyan-300'
-            }`}>
-              <ShieldCheck className={`h-4 w-4 ${slide.theme === 'light' ? 'text-royal-600' : 'text-cyan-400'}`} />
-              {slide.label}
-            </div>
+          <div className={`inline-flex items-center gap-2.5 rounded-full px-4 py-2 text-xs font-bold uppercase tracking-[0.14em] backdrop-blur-md ${
+            slide.theme === 'light'
+              ? 'border border-royal-600/20 bg-white/85 text-royal-700'
+              : 'border border-cyan-400/35 bg-navy-950/55 text-cyan-300'
+          }`}>
+            <ShieldCheck className={`h-4 w-4 ${slide.theme === 'light' ? 'text-royal-600' : 'text-cyan-400'}`} />
+            {slide.label}
+          </div>
 
-            <h1 key={activeSlide} className={`max-w-[520px] animate-[fadeIn_0.5s_ease-out] font-display text-[2.4rem] font-extrabold leading-[1.08] tracking-tight sm:text-5xl lg:text-[3.6rem] ${
-              slide.theme === 'light' ? 'text-navy-900' : 'text-white'
-            }`}>
-              {slide.title}{' '}
-              <span className={`bg-gradient-to-r bg-clip-text text-transparent ${
+          <h1 key={activeSlide} className={`max-w-[640px] animate-[fadeIn_0.5s_ease-out] font-display text-[2.4rem] font-extrabold leading-[1.08] tracking-tight sm:text-5xl lg:text-[3.25rem] xl:text-[2.5rem] ${
+            slide.theme === 'light' ? 'text-navy-900' : 'text-white'
+          }`}>
+            {slide.title}{' '}
+            <span className={`bg-gradient-to-r bg-clip-text text-transparent ${
+              slide.theme === 'light'
+                ? 'from-royal-700 to-cyan-600'
+                : 'from-cyan-200 to-cyan-400'
+            } block`}>
+              {slide.accent}{slide.end ? ` ${slide.end}` : ''}
+            </span>
+          </h1>
+
+          <p className={`max-w-[500px] border-l-2 pl-5 text-base leading-relaxed sm:text-lg xl:text-base ${
+            slide.theme === 'light'
+              ? 'border-royal-600/70 text-silver-500'
+              : 'border-cyan-400/70 text-silver-100'
+          }`}>
+            {slide.description}
+          </p>
+
+          <div className="flex flex-wrap items-center gap-4 pt-2">
+            <Link
+              to={slide.primaryRoute}
+              className={`btn-primary px-6 py-4 xl:py-3 ${
                 slide.theme === 'light'
-                  ? 'from-royal-700 to-cyan-600'
-                  : 'from-cyan-200 to-cyan-400'
-              } block`}>
-                {slide.accent}{slide.end ? ` ${slide.end}` : ''}
-              </span>
-            </h1>
-
-            <p className={`max-w-[500px] border-l-2 pl-5 text-base leading-relaxed sm:text-lg ${
-              slide.theme === 'light'
-                ? 'border-royal-600/70 text-silver-500'
-                : 'border-cyan-400/70 text-silver-100'
-            }`}>
-              {slide.description}
-            </p>
-
-            <div className="flex flex-wrap items-center gap-4 pt-2">
-              <Link
-                to={slide.primaryRoute}
-                className={`btn-primary px-6 py-4 ${
-                  slide.theme === 'light'
-                    ? 'border border-royal-700 bg-royal-700 shadow-lg shadow-royal-700/20 hover:bg-royal-600'
-                    : 'bg-royal-500 shadow-lg shadow-royal-600/30 hover:bg-royal-600'
-                }`}
-              >
-                Explore Our Products
-                <ArrowRight className="h-4 w-4" />
-              </Link>
-              <Link
-                to={slide.secondaryRoute}
-                className={`px-6 py-4 ${
-                  slide.theme === 'light'
-                    ? 'inline-flex items-center justify-center gap-2 rounded-xl border border-silver-300 bg-white text-sm font-semibold text-navy-900 shadow-sm transition hover:border-royal-600/40 hover:text-royal-700'
-                    : 'btn-glass-light'
-                }`}
-              >
-                <ArrowRight className={`h-4 w-4 ${slide.theme === 'light' ? 'text-royal-600' : 'text-cyan-400'}`} />
-                {slide.secondaryLabel}
-              </Link>
-            </div>
+                  ? 'border border-royal-700 bg-royal-700 shadow-lg shadow-royal-700/20 hover:bg-royal-600'
+                  : 'bg-royal-500 shadow-lg shadow-royal-600/30 hover:bg-royal-600'
+              }`}
+            >
+              Explore Our Products
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+            <Link
+              to={slide.secondaryRoute}
+              className={`px-6 py-4 xl:py-3 ${
+                slide.theme === 'light'
+                  ? 'inline-flex items-center justify-center gap-2 rounded-xl border border-silver-300 bg-white text-sm font-semibold text-navy-900 shadow-sm transition hover:border-royal-600/40 hover:text-royal-700'
+                  : 'btn-glass-light'
+              }`}
+            >
+              <ArrowRight className={`h-4 w-4 ${slide.theme === 'light' ? 'text-royal-600' : 'text-cyan-400'}`} />
+              {slide.secondaryLabel}
+            </Link>
+          </div>
           </motion.div>
         </div>
-      </div>
+      )}
 
       <Swiper
         modules={[Autoplay, EffectFade, Pagination]}
@@ -139,16 +131,18 @@ export default function Hero() {
         onSlideChange={(instance) => {
           setActiveSlide(instance.realIndex);
         }}
-        className="hero-background-swiper relative mx-auto aspect-video w-[calc(100%-2rem)] overflow-hidden rounded-2xl bg-[#e2e5e4] shadow-glass-lg xl:absolute xl:inset-y-0 xl:right-0 xl:mx-0 xl:aspect-auto xl:h-full xl:w-[53%] xl:rounded-none xl:shadow-none"
+        className={`hero-background-swiper overflow-hidden bg-[#dcdcdc] ${
+          isFullBleedSlide
+            ? 'absolute inset-0 h-full w-full'
+            : `relative w-full ${slide.imageAspect}`
+        }`}
       >
         {HERO_SLIDES.map((item) => (
-          <SwiperSlide key={item.image} className="bg-[#e2e5e4]">
+          <SwiperSlide key={item.image} className="bg-[#dcdcdc]">
             <img
               src={item.image}
               alt={item.label}
-              className={`h-full w-full ${
-                item.imageFit === 'cover' ? 'object-cover' : 'object-contain'
-              }`}
+              className="h-full w-full object-cover object-center"
             />
           </SwiperSlide>
         ))}

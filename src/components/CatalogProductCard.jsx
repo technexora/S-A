@@ -10,14 +10,14 @@ export default function CatalogProductCard({ product }) {
     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-silver-200 bg-white shadow-[0_8px_24px_-18px_rgba(10,22,40,0.35)] transition duration-300 hover:-translate-y-1 hover:border-royal-500/30 hover:shadow-card-hover">
       <Link
         to={detailsUrl}
-        className="relative block aspect-[4/3] overflow-hidden bg-silver-100"
+        className="relative block aspect-[16/10] overflow-hidden bg-white"
         aria-label={`View ${product.name} details`}
       >
         <img
           src={product.image}
           alt={product.name}
           loading="lazy"
-          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+          className="h-full w-full object-contain p-2"
         />
         <span className="absolute left-3 top-3 rounded-full border border-white/80 bg-white/95 px-2.5 py-1 text-[10px] font-semibold text-navy-800 shadow-sm">
           {product.category}

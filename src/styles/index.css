@@ -74,12 +74,13 @@
 }
 
 .hero-background-swiper .swiper-pagination {
-  bottom: 24px !important;
+  bottom: 12px !important;
   left: 50% !important;
   width: auto !important;
   margin-left: 0;
   transform: translateX(-50%);
   text-align: center;
+  z-index: 10;
 }
 
 .hero-background-swiper .swiper-pagination-bullet {
