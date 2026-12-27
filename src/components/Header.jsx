@@ -72,14 +72,14 @@ function ProductSearch({ value, onChange, onSubmit, className = '' }) {
 const PRODUCT_COMPANIES = [
   {
     name: 'S&A Synergy',
-    subtitle: 'Fibre Glass & Transformer Products',
+    subtitle: 'A dedicated unit for Transformer insulating material and accessories',
     to: '/products/sanergy',
     icon: Layers,
     products: SANERGY_PRODUCTS,
   },
   {
     name: 'S&A Marketing',
-    subtitle: 'Industrial, Hardware & Electrical Supplies',
+    subtitle: 'A dedicated for Hardware,Electrical and Safety Materials',
     to: '/products/marketing',
     icon: Cpu,
     products: MARKETING_PRODUCTS,

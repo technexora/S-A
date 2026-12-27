@@ -2,12 +2,9 @@ import { MEDIA } from '../assets/media';
 import { createCatalogCategories, createCatalogProducts } from './createCatalogProducts';
 
 const entries = [
-  { name: 'Fiber Glass Sheet - Yellow', category: 'Electrical Insulation', image: MEDIA.prodFiberGlassSheetVariant1 },
-  { name: 'Fiber Glass Sheet - White', category: 'Electrical Insulation', image: MEDIA.prodFiberGlassSheetVariant2 },
-  { name: 'Fiber Glass Sheet - Red', category: 'Electrical Insulation', image: MEDIA.prodFiberGlassSheetVariant3 },
-  { name: 'Fiber Glass Sheet - Green', category: 'Electrical Insulation', image: MEDIA.prodFiberGlassSheetVariant4 },
+  { name: 'Fiber Glass Sheet', category: 'Electrical Insulation', image: MEDIA.prodFiberGlassSheetVariant4 },
   ...MEDIA.prodFiberGlassLinkBoardComponents.map((image, index) => ({
-    name: `Fiber Glass Link Board & Component - Type ${String(index + 1).padStart(2, '0')}`,
+    name: `Fiber Glass Link Board & Component ${String(index + 1).padStart(2, '0')}`,
     category: 'Fiber Glass Link Board & Components',
     image,
   })),
