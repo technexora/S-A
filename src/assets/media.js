@@ -36,15 +36,15 @@ export const MEDIA = {
     (_, index) =>
       `/images/copper-riser-assembly-board-variant-${String(index + 1).padStart(2, '0')}.jpg`
   ),
-  prodFiberGlassTubes: '/images/fiberglass-tubes-4k.svg',
-  prodTransformerRadiator: '/images/transformer-radiator-4k.svg',
+  prodFiberGlassTubes: '/images/fiberglass-tubes.jpg',
+  prodTransformerRadiator: '/images/Transformer Radiators.jpg',
   prodCopperRiserBoard: '/images/copper-riser-board-4k.svg',
   prodPrecompressedBoard: '/images/precompressed-board-4k.svg',
   prodInsulatingPaper: '/images/insulating-paper-4k.svg',
   prodTransformer: '/images/prod-transformer.jpg',
   prodHardwareElectrical: '/images/prod-hardware-electrical.jpg',
   heroSanergyElectrical: '/images/hero-sanergy-electrical-wide.png',
-  homeTextiles: '/images/home-textiles.svg',
+  homeTextiles: '/images/home-textiles.jpeg',
   homeTextilesHero: '/images/home-textiles-hero-3d.svg',
   homeTextilePillows: '/images/home-textiles-pillows.svg',
   homeTextileQuilt: '/images/home-textiles-quilt.svg',
