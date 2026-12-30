@@ -5,27 +5,26 @@ const entries = [
   {
     name: 'Nut, Bolt and Stud',
     category: 'Hardware & Fasteners',
-    image: MEDIA.prodHardwareElectrical,
+    image: MEDIA.prodNutBoltAndStud,
   },
   {
     name: 'Industrial Safety Material',
     category: 'Safety Supplies',
-    image: MEDIA.companyMarketing,
+    image: MEDIA.prodElectricalSafetyMaterial,
   },
   { name: 'Hardware', category: 'Hardware & Fasteners', image: MEDIA.prodHardwareElectrical },
   { name: 'Plastic Bin, Crate', category: 'Plastic Products', image: MEDIA.prodPlasticBins },
-  { name: 'Tarpaulin', category: 'Protective Covers', image: MEDIA.companyMarketing },
+  { name: 'Tarpaulin', category: 'Protective Covers', image: MEDIA.prodTarpaulin },
   {
     name: 'Tarpaulin Fumigation Cover',
     category: 'Protective Covers',
-    image: MEDIA.companyMarketing,
-    gallery: [MEDIA.companyMarketing, MEDIA.prodHardwareElectrical],
+    image: MEDIA.prodTarpaulinFumigationCover,
   },
-  { name: 'Soldering Stick', category: 'Electrical Supplies', image: MEDIA.prodHardwareElectrical },
-  { name: 'Electrical Cable, Wire', category: 'Electrical Supplies', image: MEDIA.prodHardwareElectrical },
-  { name: 'Thimble & Lugs', category: 'Electrical Supplies', image: MEDIA.prodHardwareElectrical },
-  { name: 'Cable Tray', category: 'Electrical Supplies', image: MEDIA.prodHardwareElectrical },
-  { name: 'Cotton Tape', category: 'Electrical Supplies', image: MEDIA.prodHardwareElectrical },
+  { name: 'Soldering Stick', category: 'Electrical Supplies', image: MEDIA.prodSolderingStick },
+  { name: 'Electrical Cable, Wire', category: 'Electrical Supplies', image: MEDIA.prodElectricalCableAndWire },
+  { name: 'Thimble & Lugs', category: 'Electrical Supplies', image: MEDIA.prodThimbleAndLugs },
+  { name: 'Cable Tray', category: 'Electrical Supplies', image: MEDIA.prodCableTray },
+  { name: 'Cotton Tape', category: 'Electrical Supplies', image: MEDIA.prodCottonTape },
 ];
 
 export const MARKETING_PRODUCTS = createCatalogProducts(

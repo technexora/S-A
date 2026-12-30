@@ -137,3 +137,9 @@ export const COMPANIES = [
 export function getCompanyBySlug(slug) {
   return COMPANIES.find((company) => company.slug === slug);
 }
+
+export const CONTACT_EMAILS = [
+  COMPANIES.find((company) => company.slug === 'marketing')?.contact?.email,
+  'info@snasynergy.in',
+  'marketing@snasynergy.in',
+].filter(Boolean);

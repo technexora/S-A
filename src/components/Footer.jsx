@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, Phone, MapPin, Globe, MessageCircle, ArrowRight } from 'lucide-react';
 import BrandLogo from './BrandLogo';
-import { GROUP_INFO } from '../data/companies';
+import { GROUP_INFO, CONTACT_EMAILS } from '../data/companies';
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -151,13 +151,16 @@ export default function Footer() {
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-cyan-300" />
                 <span>8799726122</span>
               </a>
-              <a
-                href="mailto:advaybharatent@gmail.com"
-                className="flex items-start gap-3 break-all text-silver-300 transition hover:text-white"
-              >
-                <Mail className="mt-0.5 h-4 w-4 shrink-0 text-cyan-300" />
-                <span>advaybharatent@gmail.com</span>
-              </a>
+              {CONTACT_EMAILS.map((email) => (
+                <a
+                  key={email}
+                  href={`mailto:${email}`}
+                  className="flex items-start gap-3 break-all text-silver-300 transition hover:text-white"
+                >
+                  <Mail className="mt-0.5 h-4 w-4 shrink-0 text-cyan-300" />
+                  <span>{email}</span>
+                </a>
+              ))}
               <div className="flex items-start gap-3 text-silver-300">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-cyan-300" />
                 <span className="text-xs leading-5">

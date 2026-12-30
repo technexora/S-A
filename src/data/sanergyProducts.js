@@ -2,7 +2,7 @@ import { MEDIA } from '../assets/media';
 import { createCatalogCategories, createCatalogProducts } from './createCatalogProducts';
 
 const entries = [
-  { name: 'Fiber Glass Sheet', category: 'Electrical Insulation', image: MEDIA.prodFiberGlassSheetVariant4 },
+  { name: 'Fiber Glass Sheet', category: 'Electrical Insulation', image: MEDIA.prodFiberGlassSheet },
   ...MEDIA.prodFiberGlassLinkBoardComponents.map((image, index) => ({
     name: `Fiber Glass Link Board & Component ${String(index + 1).padStart(2, '0')}`,
     category: 'Fiber Glass Link Board & Components',
@@ -22,7 +22,7 @@ const entries = [
   ...MEDIA.prodFilamentCylinderTubeVariants.map((image, index) => ({
     name: `Filament Cylinder & Tube - Type ${String(index + 1).padStart(2, '0')}`,
     category: 'Electrical Insulation',
-    image,
+    image: index === 0 ? MEDIA.prodFiberGlassTubes : image,
   })),
   ...MEDIA.prodCopperRiserAssemblyBoardVariants.map((image, index) => ({
     name: `Copper Riser & Assembly Board - Type ${String(index + 1).padStart(2, '0')}`,

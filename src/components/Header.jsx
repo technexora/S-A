@@ -17,7 +17,7 @@ import BrandLogo from './BrandLogo';
 import { SANERGY_PRODUCTS } from '../data/sanergyProducts';
 import { MARKETING_PRODUCTS } from '../data/marketingProducts';
 import { THIRD_COMPANY_PRODUCTS } from '../data/thirdCompanyProducts';
-import { COMPANIES } from '../data/companies';
+import { COMPANIES, CONTACT_EMAILS } from '../data/companies';
 
 const SEARCHABLE_PRODUCTS = [...SANERGY_PRODUCTS, ...MARKETING_PRODUCTS];
 const MARKETING_CONTACT = COMPANIES.find((company) => company.slug === 'marketing')?.contact;
@@ -227,25 +227,28 @@ export default function Header() {
             onSubmit={handleProductSearch}
             className="mx-auto hidden w-full max-w-[560px] flex-1 lg:flex"
           />
-          <div className="ml-auto hidden items-center gap-5 text-xs xl:flex">
+          <div className="ml-auto hidden shrink-0 items-center gap-2 text-xs lg:flex">
             {MARKETING_CONTACT?.mobile && (
               <a
                 href={`tel:+91${MARKETING_CONTACT.mobile}`}
-                className="inline-flex items-center gap-2 whitespace-nowrap rounded-lg px-2 py-2 font-medium text-navy-800 transition hover:bg-royal-600/[0.06] hover:text-royal-700"
+                className="inline-flex items-center gap-2 whitespace-nowrap rounded-lg px-2 py-1 font-medium text-navy-800 transition hover:bg-royal-600/[0.06] hover:text-royal-700"
               >
                 <Phone className="h-4 w-4 shrink-0 text-royal-600" />
                 +91 {MARKETING_CONTACT.mobile}
               </a>
             )}
-            {MARKETING_CONTACT?.email && (
-              <a
-                href={`mailto:${MARKETING_CONTACT.email}`}
-                className="inline-flex items-center gap-2 whitespace-nowrap rounded-lg px-2 py-2 font-medium text-navy-800 transition hover:bg-royal-600/[0.06] hover:text-royal-700"
-              >
-                <Mail className="h-4 w-4 shrink-0 text-royal-600" />
-                {MARKETING_CONTACT.email}
-              </a>
-            )}
+            <div className="flex flex-col items-start">
+              {CONTACT_EMAILS.map((email) => (
+                <a
+                  key={email}
+                  href={`mailto:${email}`}
+                  className="inline-flex items-center gap-2 whitespace-nowrap rounded-lg px-2 py-0.5 font-medium text-navy-800 transition hover:bg-royal-600/[0.06] hover:text-royal-700"
+                >
+                  <Mail className="h-4 w-4 shrink-0 text-royal-600" />
+                  {email}
+                </a>
+              ))}
+            </div>
           </div>
           <div className="hidden shrink-0 items-center gap-3 lg:flex">
             <Link to="/contact?intent=quote" className="btn-primary px-5 py-3 text-xs shadow-md shadow-royal-600/10">
@@ -381,15 +384,16 @@ export default function Header() {
                   +91 {MARKETING_CONTACT.mobile}
                 </a>
               )}
-              {MARKETING_CONTACT?.email && (
+              {CONTACT_EMAILS.map((email) => (
                 <a
-                  href={`mailto:${MARKETING_CONTACT.email}`}
+                  key={email}
+                  href={`mailto:${email}`}
                   className="flex items-center gap-2 rounded-xl px-4 py-2 text-sm text-navy-800 hover:bg-silver-100"
                 >
                   <Mail className="h-4 w-4 text-royal-600" />
-                  {MARKETING_CONTACT.email}
+                  {email}
                 </a>
-              )}
+              ))}
               <NavLink
                 to="/"
                 end
