@@ -3,11 +3,12 @@ import { createCatalogCategories, createCatalogProducts } from './createCatalogP
 
 const entries = [
   { name: 'Fiber Glass Sheet', category: 'Electrical Insulation', image: MEDIA.prodFiberGlassSheet },
-  ...MEDIA.prodFiberGlassLinkBoardComponents.map((image, index) => ({
-    name: `Fiber Glass Link Board & Component ${String(index + 1).padStart(2, '0')}`,
-    category: 'Fiber Glass Link Board & Components',
-    image,
-  })),
+  {
+    name: 'Fiber Glass Link & Components',
+    category: 'Fiber Glass Link & Components',
+    image: MEDIA.prodFiberGlassLinkBoardComponents[0],
+    gallery: MEDIA.prodFiberGlassLinkBoardComponents,
+  },
   ...MEDIA.prodEpoxyInsulatorVariants.map((image, index) => ({
     name: `Epoxy Insulator - Type ${String(index + 1).padStart(2, '0')}`,
     category: 'Electrical Insulation',
@@ -29,7 +30,13 @@ const entries = [
     category: 'Transformer Components',
     image,
   })),
+  { name: 'Fiber Glass Sleeve', category: 'Electrical Insulation', image: MEDIA.prodFiberGlassSleeve },
+  { name: 'Pre Compressed Board', category: 'Electrical Insulation', image: MEDIA.prodPreCompressedBoard },
+  { name: 'Insulating Paper', category: 'Electrical Insulation', image: MEDIA.prodInsulatingPaper },
+  { name: 'Cork Sheet', category: 'Electrical Insulation', image: MEDIA.prodCorkSheet },
 ];
 
-export const SANERGY_PRODUCTS = createCatalogProducts('sanergy', 'S&A Synergy', entries);
+// Keep IDs 3–17 reserved for the former listings so saved carts stay valid.
+export const SANERGY_PRODUCTS = createCatalogProducts('sanergy', 'S&A Synergy', entries)
+  .map((product, index) => index < 2 ? product : { ...product, id: `sanergy-${index + 16}` });
 export const SANERGY_CATEGORIES = createCatalogCategories(SANERGY_PRODUCTS);

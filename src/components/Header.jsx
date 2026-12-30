@@ -79,7 +79,7 @@ const PRODUCT_COMPANIES = [
   },
   {
     name: 'S&A Marketing',
-    subtitle: 'A dedicated for Hardware,Electrical and Safety Materials',
+    subtitle: 'Your Trusted Partner for Hardware, Electrical & Safety Supplies',
     to: '/products/marketing',
     icon: Cpu,
     products: MARKETING_PRODUCTS,

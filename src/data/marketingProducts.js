@@ -10,7 +10,7 @@ const entries = [
   {
     name: 'Industrial Safety Material',
     category: 'Safety Supplies',
-    image: MEDIA.prodElectricalSafetyMaterial,
+    image: MEDIA.prodIndustrialSafetyMaterial,
   },
   { name: 'Hardware', category: 'Hardware & Fasteners', image: MEDIA.prodHardwareElectrical },
   { name: 'Plastic Bin, Crate', category: 'Plastic Products', image: MEDIA.prodPlasticBins },

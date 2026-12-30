@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="140" y1="0" x2="1490" y2="770" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F2EC"/>
+      <stop offset=".58" stop-color="#E9E8E2"/>
+      <stop offset="1" stop-color="#D9E1E0"/>
+    </linearGradient>
+    <radialGradient id="sunlight" cx="0" cy="0" r="1" gradientTransform="matrix(1010 560 -260 470 1260 180)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF8" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#FFFDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="760" x2="1510" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8C1A5"/>
+      <stop offset=".5" stop-color="#C9AD8D"/>
+      <stop offset="1" stop-color="#A98566"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="250" y1="605" x2="370" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A77954"/>
+      <stop offset=".52" stop-color="#805A40"/>
+      <stop offset="1" stop-color="#624632"/>
+    </linearGradient>
+    <linearGradient id="headboard" x1="580" y1="190" x2="1410" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D0B99F"/>
+      <stop offset=".48" stop-color="#B99878"/>
+      <stop offset="1" stop-color="#947357"/>
+    </linearGradient>
+    <linearGradient id="headboardSide" x1="1390" y1="250" x2="1460" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9E8063"/>
+      <stop offset="1" stop-color="#755840"/>
+    </linearGradient>
+    <linearGradient id="mattress" x1="410" y1="500" x2="1430" y2="790" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF8"/>
+      <stop offset=".48" stop-color="#F4F1E9"/>
+      <stop offset="1" stop-color="#D8DCD7"/>
+    </linearGradient>
+    <linearGradient id="mattressSide" x1="460" y1="692" x2="1430" y2="865" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4F0E7"/>
+      <stop offset=".55" stop-color="#DEDCD4"/>
+      <stop offset="1" stop-color="#B9C1BC"/>
+    </linearGradient>
+    <linearGradient id="duvet" x1="530" y1="490" x2="1070" y2="790" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFEFA"/>
+      <stop offset=".55" stop-color="#F0F0E9"/>
+      <stop offset="1" stop-color="#D7DDD8"/>
+    </linearGradient>
+    <linearGradient id="pillow" x1="650" y1="410" x2="890" y2="550" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFEFB"/>
+      <stop offset=".62" stop-color="#F5F2EB"/>
+      <stop offset="1" stop-color="#D5D6D0"/>
+    </linearGradient>
+    <linearGradient id="pillowAccent" x1="1010" y1="410" x2="1200" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FAF8F1"/>
+      <stop offset=".65" stop-color="#E8EAE4"/>
+      <stop offset="1" stop-color="#C7D1CC"/>
+    </linearGradient>
+    <linearGradient id="throw" x1="680" y1="650" x2="1430" y2="745" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#829A91"/>
+      <stop offset=".52" stop-color="#637D77"/>
+      <stop offset="1" stop-color="#405D5B"/>
+    </linearGradient>
+    <linearGradient id="windowGlass" x1="70" y1="120" x2="370" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D6E4E4"/>
+      <stop offset="1" stop-color="#9DB8B8"/>
+    </linearGradient>
+    <linearGradient id="pot" x1="158" y1="620" x2="280" y2="790" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BC916B"/>
+      <stop offset="1" stop-color="#79563D"/>
+    </linearGradient>
+    <pattern id="quilt" width="72" height="72" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 0H72M0 36H72" stroke="#C9D0C9" stroke-opacity=".4" stroke-width="2"/>
+      <path d="M36 0V72" stroke="#FFF" stroke-opacity=".46" stroke-width="2"/>
+    </pattern>
+    <filter id="roomShadow" x="170" y="350" width="1390" height="630" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <filter id="softShadow" x="400" y="130" width="1110" height="790" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="17"/>
+    </filter>
+    <filter id="smallShadow" x="40" y="420" width="440" height="430" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <clipPath id="duvetClip">
+      <path d="M410 542C578 491 1170 482 1439 527L1475 695C1257 765 665 782 432 728L410 542Z"/>
+    </clipPath>
+  </defs>
+
+  <path fill="url(#wall)" d="M0 0H1600V765H0z"/>
+  <path fill="url(#sunlight)" d="M0 0H1600V765H0z"/>
+  <path fill="url(#floor)" d="M0 750H1600V1000H0z"/>
+  <path stroke="#B99A79" stroke-opacity=".45" stroke-width="5" d="M0 793H1600M0 904H1600"/>
+  <path stroke="#E8D8C4" stroke-opacity=".55" stroke-width="3" d="M170 750L90 1000M520 750L490 1000M1170 750L1250 1000"/>
+
+  <ellipse cx="898" cy="832" fill="#534638" fill-opacity=".26" filter="url(#roomShadow)" rx="592" ry="76"/>
+
+  <g>
+    <rect x="76" y="102" width="326" height="342" rx="18" fill="#778F90" fill-opacity=".2"/>
+    <rect x="93" y="119" width="292" height="310" rx="10" fill="#F1F1E9" stroke="#D3DBD7" stroke-width="10"/>
+    <rect x="108" y="134" width="262" height="280" rx="5" fill="url(#windowGlass)"/>
+    <path fill="#E4ECE6" d="M108 310C166 265 227 276 239 308C280 267 330 274 370 304V414H108V310Z"/>
+    <path fill="#7D9B83" d="M108 342C165 315 208 321 239 347C281 319 331 324 370 345V414H108V342Z"/>
+    <path stroke="#F7F5EF" stroke-width="13" d="M239 134V414M108 276H370"/>
+    <path stroke="#C4D0CC" stroke-width="4" d="M119 145H359M119 403H359"/>
+  </g>
+
+  <g>
+    <ellipse cx="229" cy="783" fill="#43352A" fill-opacity=".28" filter="url(#smallShadow)" rx="142" ry="32"/>
+    <path fill="url(#pot)" d="M130 624H300L282 786H148L130 624Z"/>
+    <path fill="#C49B75" d="M120 603H310V638H120z"/>
+    <path stroke="#D9B18A" stroke-opacity=".55" stroke-width="5" d="M151 650L165 770M279 650L265 770"/>
+    <path stroke="#78634A" stroke-linecap="round" stroke-width="8" d="M214 610V448"/>
+    <path fill="#547B62" d="M211 510C147 476 128 424 147 386C193 410 221 454 211 510ZM219 498C219 433 249 386 292 370C304 425 280 472 219 498ZM209 485C159 453 139 410 143 372C184 388 211 430 209 485Z"/>
+    <path fill="#779779" d="M213 507C194 458 201 424 221 398C242 428 242 469 213 507Z"/>
+  </g>
+
+  <g>
+    <path fill="url(#wood)" d="M354 632H500V791H354z"/>
+    <path fill="#B18762" d="M338 614H516V648H338z"/>
+    <path fill="#614832" d="M366 780H388V854H366zM464 780H486V854H464z"/>
+    <path stroke="#D6B08B" stroke-opacity=".36" stroke-width="3" d="M371 663H483M371 735H483"/>
+    <ellipse cx="426" cy="606" fill="#F4E9D7" rx="35" ry="10"/>
+    <path fill="#B88758" d="M407 554H445L453 604H399L407 554Z"/>
+    <path fill="#E8D0AE" d="M403 552C403 541 449 541 449 552V559H403V552Z"/>
+    <path fill="#FFF6E7" d="M423 503C423 486 427 474 426 456" stroke="#FFF6E7" stroke-width="5"/>
+    <path fill="#E9D6B8" d="M392 510C392 478 408 456 426 438C444 456 460 478 460 510H392Z"/>
+    <path fill="#FFF4DF" fill-opacity=".55" d="M426 444C408 469 404 485 405 508H426V444Z"/>
+  </g>
+
+  <g>
+    <path fill="#6F5540" fill-opacity=".22" filter="url(#softShadow)" d="M530 220H1430V630H530z"/>
+    <path fill="url(#headboardSide)" d="M1374 220H1432C1464 220 1488 245 1488 277V593C1488 619 1467 640 1441 640H1374V220Z"/>
+    <rect x="552" y="208" width="848" height="432" rx="54" fill="url(#headboard)"/>
+    <rect x="576" y="231" width="800" height="386" rx="40" stroke="#E5D2BB" stroke-opacity=".35" stroke-width="4"/>
+    <path stroke="#8E7054" stroke-opacity=".38" stroke-width="4" d="M976 245V602"/>
+    <path stroke="#E8D5BD" stroke-opacity=".28" stroke-width="3" d="M600 265H1350M600 585H1350"/>
+    <path fill="#E6D6C1" fill-opacity=".15" d="M600 270H1350V595H600z"/>
+  </g>
+
+  <g>
+    <path fill="#50473D" fill-opacity=".18" filter="url(#softShadow)" d="M398 494C629 437 1285 439 1464 488L1510 781C1258 856 644 850 408 778L398 494Z"/>
+    <path fill="#AEB7B1" d="M402 582C660 530 1238 528 1458 567L1492 768C1251 826 652 826 424 768L402 582Z"/>
+    <path fill="url(#mattress)" d="M393 525C608 476 1250 472 1444 520L1462 686C1246 740 657 748 416 695L393 525Z"/>
+    <path fill="url(#mattressSide)" d="M416 680C657 732 1246 724 1462 670L1492 785C1260 845 654 851 430 790L416 680Z"/>
+    <path stroke="#FFF" stroke-opacity=".85" stroke-width="8" d="M421 692C661 741 1249 734 1467 681"/>
+    <path stroke="#B6BDB7" stroke-opacity=".65" stroke-width="4" d="M439 764C685 813 1230 808 1477 757"/>
+  </g>
+
+  <g>
+    <path fill="url(#pillow)" d="M629 406C646 373 675 359 722 364L864 381C907 386 935 417 931 456L922 526C917 555 894 575 862 574L638 561C604 559 582 531 588 496L598 443C602 427 613 414 629 406Z"/>
+    <path stroke="#D4D0C8" stroke-opacity=".68" stroke-width="6" d="M626 430C699 454 814 464 896 438M615 465C692 489 820 499 911 470"/>
+    <path fill="#FFF" fill-opacity=".4" d="M626 408C663 381 713 385 764 390C698 402 650 430 617 457C614 434 618 419 626 408Z"/>
+    <path fill="url(#pillowAccent)" d="M1007 396C1026 371 1051 360 1093 364L1260 380C1301 384 1328 411 1327 449L1324 518C1323 550 1302 569 1271 569L1032 559C1000 558 979 533 981 500L985 440C986 421 993 405 1007 396Z"/>
+    <path stroke="#C3CAC4" stroke-opacity=".78" stroke-width="6" d="M1010 430C1082 452 1191 461 1287 434M996 465C1071 487 1196 496 1301 466"/>
+    <path fill="#FFF" fill-opacity=".35" d="M1005 402C1041 377 1082 382 1144 387C1080 403 1023 426 991 455C989 432 994 413 1005 402Z"/>
+  </g>
+
+  <g clip-path="url(#duvetClip)">
+    <path fill="url(#duvet)" d="M410 542C578 491 1170 482 1439 527L1475 695C1257 765 665 782 432 728L410 542Z"/>
+    <path fill="url(#quilt)" d="M410 542C578 491 1170 482 1439 527L1475 695C1257 765 665 782 432 728L410 542Z"/>
+    <path stroke="#FFF" stroke-opacity=".78" stroke-width="12" d="M446 550C627 513 1202 505 1415 544"/>
+    <path stroke="#C4CBC4" stroke-opacity=".7" stroke-width="5" d="M448 699C710 750 1232 739 1455 682"/>
+    <path fill="#FFF" fill-opacity=".28" d="M448 550C684 506 1030 500 1224 516C1026 540 800 570 470 628L448 550Z"/>
+    <path fill="#D9E1DC" fill-opacity=".48" d="M1035 544C1195 527 1340 532 1443 555L1458 679C1334 715 1200 731 1047 731C1101 675 1102 602 1035 544Z"/>
+  </g>
+
+  <g>
+    <path fill="url(#throw)" d="M1050 649C1191 664 1349 644 1465 610L1483 703C1351 745 1191 765 1054 752L1050 649Z"/>
+    <path stroke="#DDE5DD" stroke-opacity=".63" stroke-width="5" d="M1092 664L1096 744M1132 664L1136 742M1172 661L1177 738M1212 657L1218 733M1252 652L1259 727M1292 646L1300 720M1332 639L1341 711M1372 631L1382 701"/>
+    <path stroke="#A8B9B0" stroke-opacity=".6" stroke-width="4" d="M1064 672C1215 686 1362 662 1470 628"/>
+  </g>
+
+  <g>
+    <path fill="#74563D" d="M480 840H1438V873H480z"/>
+    <path fill="#604832" d="M506 867H542V943H506zM1381 865H1417V939H1381z"/>
+    <path fill="#8C694A" fill-opacity=".5" d="M480 840H1438V854H480z"/>
+    <path stroke="#D2B08C" stroke-opacity=".45" stroke-width="4" d="M531 884H1364"/>
+  </g>
+
+  <path fill="#FFF" fill-opacity=".2" d="M0 0H1600V14H0z"/>
+</svg>

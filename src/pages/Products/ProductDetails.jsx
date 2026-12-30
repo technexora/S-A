@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import React, { useRef, useState } from 'react';
+import { useParams, Link, Navigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { ArrowLeft, CheckCircle2, MessageCircle, Layers } from 'lucide-react';
 import { Swiper, SwiperSlide } from 'swiper/react';
@@ -24,6 +24,11 @@ const PRODUCTS_BY_COMPANY = {
 export default function ProductDetails() {
   const { companySlug, productSlug } = useParams();
   const [activeImageIndex, setActiveImageIndex] = useState(0);
+  const gallery = useRef(null);
+
+  if (companySlug === 'sanergy' && /^fiber-glass-link-board-and-component-(?:type-)?(?:0[1-9]|1[0-6])$/.test(productSlug)) {
+    return <Navigate replace to="/products/sanergy/fiber-glass-link-and-components" />;
+  }
 
   const company = getCompanyBySlug(companySlug);
   const companyProducts = PRODUCTS_BY_COMPANY[companySlug] || [];
@@ -79,9 +84,14 @@ export default function ProductDetails() {
         <div className="corporate-container">
           <div className="grid gap-10 lg:grid-cols-12">
             {/* Gallery Column */}
-            <div className="lg:col-span-6 space-y-4">
+            <div className="min-w-0 lg:col-span-6 space-y-4">
               <div className="overflow-hidden rounded-3xl border border-silver-200 bg-white p-3 shadow-glass">
                 <Swiper
+                  key={product.slug}
+                  onSwiper={(swiper) => {
+                    gallery.current = swiper;
+                    setActiveImageIndex(swiper.activeIndex);
+                  }}
                   modules={[Pagination, Thumbs]}
                   pagination={{ clickable: true }}
                   onSlideChange={(swiper) => setActiveImageIndex(swiper.activeIndex)}
@@ -102,7 +112,10 @@ export default function ProductDetails() {
               {images.length > 1 && (
                 <div className="grid grid-cols-4 gap-3">
                   {images.map((imgSrc, idx) => (
-                    <div
+                    <button
+                      type="button"
+                      aria-pressed={activeImageIndex === idx}
+                      onClick={() => gallery.current?.slideTo(idx)}
                       key={`thumb-${idx}`}
                       className={`overflow-hidden rounded-2xl border p-1 bg-white transition ${
                         activeImageIndex === idx
@@ -115,7 +128,7 @@ export default function ProductDetails() {
                         alt={`${product.name} thumbnail ${idx + 1}`}
                         className="aspect-[4/3] w-full rounded-xl object-contain p-1"
                       />
-                    </div>
+                    </button>
                   ))}
                 </div>
               )}
