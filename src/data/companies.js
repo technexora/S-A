@@ -21,7 +21,7 @@ export const COMPANIES = [
     code: 'DIV-01',
     name: 'S&A Synergy',
     shortName: 'S&A Synergy',
-    associatedName: 'Fibre & Fibre Glass Products Division',
+    associatedName: 'Transformer insulating material & Accessories division',
     industry: 'Electrical Insulation & Transformer Components',
     productRoute: '/products/sanergy',
     detailsRoute: '/companies/sanergy',

@@ -71,7 +71,7 @@ function FeaturedCollectionCard({ company }) {
         aria-label={`Explore ${company.associatedName}`}
       >
         <img
-          src={MEDIA.homeTextilesHero}
+          src={MEDIA.homeTextiles}
           alt="COZIANA COMFORT bedding and home textiles collection"
           loading="lazy"
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"

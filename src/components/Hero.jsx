@@ -25,7 +25,7 @@ const HERO_SLIDES = [
     theme: 'dark',
   },
   {
-    image: MEDIA.homeTextilesHero,
+    image: MEDIA.homeTextiles,
     imageAspect: 'aspect-[8/5]',
     label: 'Advay Bharat Enterprises · COZIANA COMFORT',
     title: 'Comfort for',
