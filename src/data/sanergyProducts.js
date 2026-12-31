@@ -31,8 +31,23 @@ const entries = [
     image,
   })),
   { name: 'Fiber Glass Sleeve', category: 'Electrical Insulation', image: MEDIA.prodFiberGlassSleeve },
-  { name: 'Pre Compressed Board', category: 'Electrical Insulation', image: MEDIA.prodPreCompressedBoard },
-  { name: 'Insulating Paper', category: 'Electrical Insulation', image: MEDIA.prodInsulatingPaper },
+  {
+    name: 'Pre Compressed Board (Press Board)',
+    slug: 'pre-compressed-board',
+    category: 'Electrical Insulation',
+    image: MEDIA.prodPreCompressedBoard,
+    gallery: [
+      MEDIA.prodPreCompressedBoard,
+      MEDIA.prodPreCompressedBoardFan,
+      MEDIA.prodPreCompressedBoardStack,
+    ],
+  },
+  {
+    name: 'Insulating Paper',
+    category: 'Electrical Insulation',
+    image: MEDIA.prodInsulatingPaper,
+    gallery: [MEDIA.prodInsulatingPaper, MEDIA.prodInsulatingPaperRoll, MEDIA.prodInsulatingPaperSheets],
+  },
   { name: 'Cork Sheet', category: 'Electrical Insulation', image: MEDIA.prodCorkSheet },
 ];
 

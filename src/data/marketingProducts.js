@@ -13,7 +13,12 @@ const entries = [
     image: MEDIA.prodIndustrialSafetyMaterial,
   },
   { name: 'Hardware', category: 'Hardware & Fasteners', image: MEDIA.prodHardwareElectrical },
-  { name: 'Plastic Bin, Crate', category: 'Plastic Products', image: MEDIA.prodPlasticBins },
+  {
+    name: 'Plastic pallet, Bin and Crate',
+    slug: 'plastic-bin-crate',
+    category: 'Plastic Products',
+    image: MEDIA.prodPlasticBins,
+  },
   { name: 'Tarpaulin', category: 'Protective Covers', image: MEDIA.prodTarpaulin },
   {
     name: 'Tarpaulin Fumigation Cover',
