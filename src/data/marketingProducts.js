@@ -29,7 +29,13 @@ const entries = [
   { name: 'Electrical Cable, Wire', category: 'Electrical Supplies', image: MEDIA.prodElectricalCableAndWire },
   { name: 'Thimble & Lugs', category: 'Electrical Supplies', image: MEDIA.prodThimbleAndLugs },
   { name: 'Cable Tray', category: 'Electrical Supplies', image: MEDIA.prodCableTray },
-  { name: 'Cotton Tape', category: 'Electrical Supplies', image: MEDIA.prodCottonTape },
+  { name: 'Tape', slug: 'tapes', category: 'Electrical Supplies', image: MEDIA.prodTapes },
+  {
+    name: 'Copper Sheet & Flat',
+    category: 'Electrical Supplies',
+    image: MEDIA.prodCopperSheet,
+    gallery: [MEDIA.prodCopperSheet, MEDIA.prodCopperFlat],
+  },
 ];
 
 export const MARKETING_PRODUCTS = createCatalogProducts(

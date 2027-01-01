@@ -12,7 +12,7 @@ import { MEDIA } from '../assets/media';
 const HERO_SLIDES = [
   {
     image: MEDIA.heroSanergyElectrical,
-    imageAspect: 'aspect-[8/5]',
+    imageAspect: 'aspect-video',
     label: 'S&A Synergy · Fibre Glass & Insulation',
     title: 'Electrical Insulation &',
     accent: 'Transformer Components',
@@ -22,6 +22,32 @@ const HERO_SLIDES = [
     primaryRoute: '/products/sanergy?search=Fiber%20Glass%20Sheet',
     secondaryRoute: '/products/sanergy',
     secondaryLabel: 'Browse Synergy Catalog',
+    theme: 'dark',
+  },
+  {
+    image: MEDIA.prodTransformer,
+    imageAspect: 'aspect-[8/5]',
+    label: 'Fibre Glass & Transformer Products',
+    title: 'S&A',
+    accent: 'Synergy',
+    description:
+      'Explore fibre glass sheets, epoxy insulators, bushings, and other transformer components.',
+    primaryRoute: '/products/sanergy',
+    secondaryRoute: '/companies/sanergy',
+    secondaryLabel: 'About S&A Synergy',
+    theme: 'dark',
+  },
+  {
+    image: MEDIA.companyMarketing,
+    imageAspect: 'aspect-[8/5]',
+    label: 'Industrial & Power Project Material',
+    title: 'S&A',
+    accent: 'Marketing',
+    description:
+      'Find fasteners, electrical supplies, safety equipment, and storage bins for industrial and power projects.',
+    primaryRoute: '/products/marketing',
+    secondaryRoute: '/companies/marketing',
+    secondaryLabel: 'About S&A Marketing',
     theme: 'dark',
   },
   {
@@ -49,7 +75,7 @@ export default function Hero() {
     <section
       className={`relative isolate overflow-hidden text-white ${
         isFullBleedSlide
-          ? 'h-[360px] sm:h-[420px] md:h-[500px] xl:h-auto xl:aspect-[2450/768]'
+          ? slide.imageAspect
           : 'bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 xl:grid xl:grid-cols-2'
       }`}
     >
@@ -142,7 +168,7 @@ export default function Hero() {
             <img
               src={item.image}
               alt={item.label}
-              className="h-full w-full object-cover object-center"
+              className={`h-full w-full object-center ${item.image === MEDIA.heroSanergyElectrical ? 'object-contain' : 'object-cover'}`}
             />
           </SwiperSlide>
         ))}

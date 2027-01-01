@@ -49,6 +49,7 @@ const entries = [
     gallery: [MEDIA.prodInsulatingPaper, MEDIA.prodInsulatingPaperRoll, MEDIA.prodInsulatingPaperSheets],
   },
   { name: 'Cork Sheet', category: 'Electrical Insulation', image: MEDIA.prodCorkSheet },
+  { name: 'Perma Wood', category: 'Electrical Insulation', image: MEDIA.prodPermaWood },
 ];
 
 // Keep IDs 3–17 reserved for the former listings so saved carts stay valid.

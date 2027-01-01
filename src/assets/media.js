@@ -1,5 +1,6 @@
 // Centralized media registry served from public/images/
 export const MEDIA = {
+  prodPermaWood: '/images/perma-wood.png',
   heroIndustrial: '/images/hero-industrial.jpg',
   companySanergy: '/images/company-sanergy.jpg',
   companySanergyUnitTwo: '/images/sanergy-unit-ii-facility.jpg',
@@ -9,7 +10,9 @@ export const MEDIA = {
   prodTarpaulin: '/images/tarpaulin.jpeg',
   prodTarpaulinFumigationCover: '/images/tarpaulin-fumigation-cover.jpeg',
   prodCableTray: '/images/cable-tray.jpeg',
-  prodCottonTape: '/images/cotton-tape.jpeg',
+  prodTapes: '/images/tapes.png',
+  prodCopperSheet: '/images/copper-sheet.png',
+  prodCopperFlat: '/images/copper-flat.png',
   prodNutBoltAndStud: '/images/nut-bolt-and-stud.jpeg',
   prodSolderingStick: '/images/soldering-stick.jpeg?v=hd1',
   prodElectricalCableAndWire: '/images/electrical-cable-and-wire.jpeg',

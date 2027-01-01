@@ -26,6 +26,10 @@ export default function ProductDetails() {
   const [activeImageIndex, setActiveImageIndex] = useState(0);
   const gallery = useRef(null);
 
+  if (companySlug === 'marketing' && productSlug === 'cotton-tape') {
+    return <Navigate replace to="/products/marketing/tapes" />;
+  }
+
   if (companySlug === 'sanergy' && /^fiber-glass-link-board-and-component-(?:type-)?(?:0[1-9]|1[0-6])$/.test(productSlug)) {
     return <Navigate replace to="/products/sanergy/fiber-glass-link-and-components" />;
   }

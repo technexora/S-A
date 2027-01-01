@@ -201,7 +201,7 @@ export default function Home() {
                   <div className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/10 to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-3">
                     <p className="font-display text-xs font-bold text-white sm:text-sm">S&amp;A Marketing</p>
-                    <p className="mt-0.5 text-[10px] text-silver-200 sm:text-xs">Industrial &amp; Hardware</p>
+                    <p className="mt-0.5 text-[10px] text-silver-200 sm:text-xs">Industrial &amp; Power Project Material</p>
                   </div>
                 </motion.div>
 
@@ -219,7 +219,7 @@ export default function Home() {
                   <div className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/10 to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-3">
                     <p className="font-display text-xs font-bold text-white sm:text-sm">COZIANA COMFORT</p>
-                    <p className="mt-0.5 text-[10px] text-silver-200 sm:text-xs">Home Textiles</p>
+                    <p className="mt-0.5 text-[10px] text-silver-200 sm:text-xs">Home Textiles Products</p>
                   </div>
                 </motion.div>
 
