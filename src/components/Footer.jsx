@@ -17,7 +17,7 @@ export default function Footer() {
           {/* Column 1: Company Introduction */}
           <div className="order-1 space-y-4 lg:col-span-3">
             <Link to="/" aria-label="S&A Synergy Home">
-              <BrandLogo dark />
+              <BrandLogo />
             </Link>
             <p className="max-w-sm text-sm leading-6 text-silver-300">
               {GROUP_INFO.shortIntro}
