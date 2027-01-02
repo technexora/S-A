@@ -265,9 +265,7 @@ export default function Home() {
             {COMPANIES.map((company) => (
               <CompanyCard
                 key={company.id}
-                company={company.slug === 'marketing'
-                  ? { ...company, image: MEDIA.homeMarketingElectrical }
-                  : company}
+                company={company}
               />
             ))}
           </div>

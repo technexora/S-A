@@ -72,7 +72,8 @@ export const COMPANIES = [
     industry: 'Industrial Supplies, Hardware & Electrical Products',
     productRoute: '/products/marketing',
     detailsRoute: '/companies/marketing',
-    image: MEDIA.companyMarketing,
+    image: MEDIA.homeMarketingElectrical,
+    detailImage: MEDIA.companyMarketing,
     tagline: 'Industrial supplies, hardware, and reliable electrical products.',
     shortDescription:
       'Industrial supplies, hardware, safety material, plastic bins and covers, and electrical products for business buyers.',

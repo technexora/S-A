@@ -35,7 +35,7 @@ export default function CompanyDetails() {
       <section className="relative overflow-hidden bg-navy-950 py-16 text-white sm:py-20">
         <div className="absolute inset-0">
           <img
-            src={company.image}
+            src={company.detailImage ?? company.image}
             alt={company.name}
             className="h-full w-full object-cover opacity-25"
           />
