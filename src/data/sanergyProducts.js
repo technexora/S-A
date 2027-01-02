@@ -25,8 +25,8 @@ const entries = [
   {
     name: 'Filament Cylinder and Tube',
     category: 'Electrical Insulation',
-    image: MEDIA.prodFiberGlassTubes,
-    gallery: [MEDIA.prodFiberGlassTubes, ...MEDIA.prodFilamentCylinderTubeVariants.slice(1)],
+    image: MEDIA.prodFilamentCylinderTubeVariants[0],
+    gallery: MEDIA.prodFilamentCylinderTubeVariants,
   },
   {
     name: 'Copper Riser & Assembly Board',
@@ -54,6 +54,7 @@ const entries = [
   },
   { name: 'Cork Sheet', category: 'Electrical Insulation', image: MEDIA.prodCorkSheet },
   { name: 'Perma Wood', category: 'Electrical Insulation', image: MEDIA.prodPermaWood },
+  { name: 'Fiber Glass Tube', category: 'Electrical Insulation', image: MEDIA.prodFiberGlassTubes },
 ];
 
 // Keep IDs 3–17 reserved for the former listings so saved carts stay valid.

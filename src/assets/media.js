@@ -53,8 +53,8 @@ export const MEDIA = {
     (_, index) =>
       `/images/copper-riser-assembly-board-variant-${String(index + 1).padStart(2, '0')}.jpg`
   ),
-  prodFiberGlassTubes: '/images/fiberglass-tubes.jpg',
   prodTransformerRadiator: '/images/Transformer Radiators.jpg',
+  prodFiberGlassTubes: '/images/fiberglass-tubes.jpg',
   prodCopperRiserBoard: '/images/copper-riser-board-4k.svg',
   prodPrecompressedBoard: '/images/precompressed-board-4k.svg',
   prodInsulatingPaper: '/images/insulating-paper.jpeg',

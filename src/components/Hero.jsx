@@ -12,7 +12,6 @@ import { MEDIA } from '../assets/media';
 const HERO_SLIDES = [
   {
     image: MEDIA.heroSanergyElectrical,
-    imageAspect: 'aspect-video',
     label: 'S&A Synergy · Fibre Glass & Insulation',
     title: 'Electrical Insulation &',
     accent: 'Transformer Components',
@@ -26,8 +25,6 @@ const HERO_SLIDES = [
   },
   {
     image: MEDIA.heroSynergyProducts,
-    imageAspect: 'aspect-[8/5]',
-    contain: true,
     label: 'Fibre Glass & Transformer Products',
     title: 'S&A',
     accent: 'Synergy',
@@ -40,8 +37,6 @@ const HERO_SLIDES = [
   },
   {
     image: MEDIA.heroMarketingProducts,
-    imageAspect: 'aspect-[8/5]',
-    contain: true,
     label: 'Industrial & Power Project Material',
     title: 'S&A',
     accent: 'Marketing',
@@ -54,7 +49,6 @@ const HERO_SLIDES = [
   },
   {
     image: MEDIA.homeTextiles,
-    imageAspect: 'aspect-[8/5]',
     label: 'Advay Bharat Enterprises · COZIANA COMFORT',
     title: 'Comfort for',
     accent: 'Everyday Living',
@@ -71,25 +65,16 @@ const HERO_SLIDES = [
 export default function Hero() {
   const [activeSlide, setActiveSlide] = useState(0);
   const slide = HERO_SLIDES[activeSlide];
-  const isFullBleedSlide = activeSlide === 0;
 
   return (
-    <section
-      className={`relative isolate overflow-hidden text-white ${
-        isFullBleedSlide
-          ? slide.imageAspect
-          : 'bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 xl:grid xl:grid-cols-2'
-      }`}
-    >
-      {!isFullBleedSlide && (
-        <div className="relative flex items-center px-4 py-12 sm:px-6 sm:py-16 lg:px-12 xl:px-12 xl:py-8">
-          <div className="pointer-events-none absolute right-0 top-0 h-40 w-40 rounded-full bg-royal-500/20 blur-3xl" />
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, ease: 'easeOut' }}
-            className="relative z-10 space-y-7 xl:space-y-3"
-          >
+    <section className="relative isolate overflow-hidden bg-navy-950 text-white">
+      <div className="pointer-events-none relative z-10 flex min-h-[38rem] items-center px-5 pb-16 pt-10 sm:min-h-[34rem] sm:px-10 lg:min-h-[clamp(34rem,43vw,48rem)] lg:px-[7%]">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, ease: 'easeOut' }}
+          className="min-w-0 space-y-5 sm:space-y-6"
+        >
           <div className={`inline-flex items-center gap-2.5 rounded-full px-4 py-2 text-xs font-bold uppercase tracking-[0.14em] backdrop-blur-md ${
             slide.theme === 'light'
               ? 'border border-royal-600/20 bg-white/85 text-royal-700'
@@ -99,7 +84,7 @@ export default function Hero() {
             {slide.label}
           </div>
 
-          <h1 key={activeSlide} className={`max-w-[640px] animate-[fadeIn_0.5s_ease-out] font-display text-[2.4rem] font-extrabold leading-[1.08] tracking-tight sm:text-5xl lg:text-[3.25rem] xl:text-[2.5rem] ${
+          <h1 key={activeSlide} className={`max-w-[640px] animate-[fadeIn_0.5s_ease-out] font-display text-[clamp(1.75rem,8vw,2.4rem)] font-extrabold leading-[1.08] tracking-tight sm:text-5xl lg:text-[3.25rem] ${
             slide.theme === 'light' ? 'text-navy-900' : 'text-white'
           }`}>
             {slide.title}{' '}
@@ -123,7 +108,7 @@ export default function Hero() {
           <div className="flex flex-wrap items-center gap-4 pt-2">
             <Link
               to={slide.primaryRoute}
-              className={`btn-primary px-6 py-4 xl:py-3 ${
+              className={`pointer-events-auto btn-primary px-6 py-4 xl:py-3 ${
                 slide.theme === 'light'
                   ? 'border border-royal-700 bg-royal-700 shadow-lg shadow-royal-700/20 hover:bg-royal-600'
                   : 'bg-royal-500 shadow-lg shadow-royal-600/30 hover:bg-royal-600'
@@ -134,7 +119,7 @@ export default function Hero() {
             </Link>
             <Link
               to={slide.secondaryRoute}
-              className={`px-6 py-4 xl:py-3 ${
+              className={`pointer-events-auto px-6 py-4 xl:py-3 ${
                 slide.theme === 'light'
                   ? 'inline-flex items-center justify-center gap-2 rounded-xl border border-silver-300 bg-white text-sm font-semibold text-navy-900 shadow-sm transition hover:border-royal-600/40 hover:text-royal-700'
                   : 'btn-glass-light'
@@ -144,9 +129,8 @@ export default function Hero() {
               {slide.secondaryLabel}
             </Link>
           </div>
-          </motion.div>
-        </div>
-      )}
+        </motion.div>
+      </div>
 
       <Swiper
         modules={[Autoplay, EffectFade, Pagination]}
@@ -159,19 +143,16 @@ export default function Hero() {
         onSlideChange={(instance) => {
           setActiveSlide(instance.realIndex);
         }}
-        className={`hero-background-swiper overflow-hidden bg-[#dcdcdc] ${
-          isFullBleedSlide
-            ? 'absolute inset-0 h-full w-full'
-            : `relative w-full ${slide.imageAspect}`
-        }`}
+        className="hero-background-swiper !absolute inset-0 h-full w-full"
       >
         {HERO_SLIDES.map((item) => (
-          <SwiperSlide key={item.image} className="bg-[#dcdcdc]">
+          <SwiperSlide key={item.image} className="relative">
             <img
               src={item.image}
-              alt={item.label}
-              className={`h-full w-full object-center ${item.contain || item.image === MEDIA.heroSanergyElectrical ? 'object-contain' : 'object-cover'}`}
+              alt=""
+              className="absolute inset-0 h-full w-full object-cover object-center"
             />
+            <div className="absolute inset-0 bg-gradient-to-r from-navy-950/95 via-navy-950/75 to-navy-950/40 lg:via-navy-950/60 lg:to-transparent" />
           </SwiperSlide>
         ))}
       </Swiper>
