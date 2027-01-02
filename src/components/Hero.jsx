@@ -25,8 +25,9 @@ const HERO_SLIDES = [
     theme: 'dark',
   },
   {
-    image: MEDIA.prodTransformer,
+    image: MEDIA.heroSynergyProducts,
     imageAspect: 'aspect-[8/5]',
+    contain: true,
     label: 'Fibre Glass & Transformer Products',
     title: 'S&A',
     accent: 'Synergy',
@@ -38,8 +39,9 @@ const HERO_SLIDES = [
     theme: 'dark',
   },
   {
-    image: MEDIA.companyMarketing,
+    image: MEDIA.heroMarketingProducts,
     imageAspect: 'aspect-[8/5]',
+    contain: true,
     label: 'Industrial & Power Project Material',
     title: 'S&A',
     accent: 'Marketing',
@@ -168,7 +170,7 @@ export default function Hero() {
             <img
               src={item.image}
               alt={item.label}
-              className={`h-full w-full object-center ${item.image === MEDIA.heroSanergyElectrical ? 'object-contain' : 'object-cover'}`}
+              className={`h-full w-full object-center ${item.contain || item.image === MEDIA.heroSanergyElectrical ? 'object-contain' : 'object-cover'}`}
             />
           </SwiperSlide>
         ))}

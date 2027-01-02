@@ -9,27 +9,31 @@ const entries = [
     image: MEDIA.prodFiberGlassLinkBoardComponents[0],
     gallery: MEDIA.prodFiberGlassLinkBoardComponents,
   },
-  ...MEDIA.prodEpoxyInsulatorVariants.map((image, index) => ({
-    name: `Epoxy Insulator - Type ${String(index + 1).padStart(2, '0')}`,
+  {
+    name: 'Epoxy Insulator',
     category: 'Electrical Insulation',
-    image,
-  })),
-  ...MEDIA.prodEpoxyBushingVariants.map((image, index) => ({
-    name: `Epoxy Bushing - Type ${String(index + 1).padStart(2, '0')}`,
+    image: MEDIA.prodEpoxyInsulatorVariants[0],
+    gallery: MEDIA.prodEpoxyInsulatorVariants,
+  },
+  {
+    name: 'Epoxy Bushing',
     category: 'Electrical Insulation',
-    image,
-  })),
+    image: MEDIA.prodEpoxyBushingVariants[0],
+    gallery: MEDIA.prodEpoxyBushingVariants,
+  },
   { name: 'Transformer Radiator', category: 'Transformer Components', image: MEDIA.prodTransformerRadiator },
-  ...MEDIA.prodFilamentCylinderTubeVariants.map((image, index) => ({
-    name: `Filament Cylinder & Tube - Type ${String(index + 1).padStart(2, '0')}`,
+  {
+    name: 'Filament Cylinder and Tube',
     category: 'Electrical Insulation',
-    image: index === 0 ? MEDIA.prodFiberGlassTubes : image,
-  })),
-  ...MEDIA.prodCopperRiserAssemblyBoardVariants.map((image, index) => ({
-    name: `Copper Riser & Assembly Board - Type ${String(index + 1).padStart(2, '0')}`,
+    image: MEDIA.prodFiberGlassTubes,
+    gallery: [MEDIA.prodFiberGlassTubes, ...MEDIA.prodFilamentCylinderTubeVariants.slice(1)],
+  },
+  {
+    name: 'Copper Riser & Assembly Board',
     category: 'Transformer Components',
-    image,
-  })),
+    image: MEDIA.prodCopperRiserAssemblyBoardVariants[0],
+    gallery: MEDIA.prodCopperRiserAssemblyBoardVariants,
+  },
   { name: 'Fiber Glass Sleeve', category: 'Electrical Insulation', image: MEDIA.prodFiberGlassSleeve },
   {
     name: 'Pre Compressed Board (Press Board)',

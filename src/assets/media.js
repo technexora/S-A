@@ -5,6 +5,7 @@ export const MEDIA = {
   companySanergy: '/images/company-sanergy.jpg',
   companySanergyUnitTwo: '/images/sanergy-unit-ii-facility.jpg',
   companyMarketing: '/images/company-marketing.jpg',
+  homeMarketingElectrical: '/images/home-marketing-electrical.png',
   companyThird: '/images/company-third.jpg',
   aboutEditorial: '/images/about-editorial.jpg',
   prodTarpaulin: '/images/tarpaulin.jpeg',
@@ -37,11 +38,11 @@ export const MEDIA = {
   prodEpoxyBushing: '/images/epoxy-bushing-4k.svg',
   prodEpoxyBushingVariants: Array.from(
     { length: 16 },
-    (_, index) => `/images/epoxy-bushing-variant-${String(index + 1).padStart(2, '0')}.jpg`
+    (_, index) => `/images/epoxy-bushing-variant-${String(index + 1).padStart(2, '0')}.jpg?v=hd1920`
   ),
   prodEpoxyInsulatorVariants: Array.from(
     { length: 8 },
-    (_, index) => `/images/epoxy-insulator-variant-${String(index + 1).padStart(2, '0')}.jpg`
+    (_, index) => `/images/epoxy-insulator-variant-${String(index + 1).padStart(2, '0')}.jpg?v=hd1920`
   ),
   prodFilamentCylinderTubeVariants: Array.from(
     { length: 12 },
@@ -62,6 +63,8 @@ export const MEDIA = {
   prodCorkSheet: '/images/cork-sheet.jpeg',
   prodTransformer: '/images/prod-transformer.jpg',
   prodHardwareElectrical: '/images/prod-hardware-electrical.jpg',
+  heroSynergyProducts: '/images/hero-synergy-products.png',
+  heroMarketingProducts: '/images/hero-marketing-products.png',
   heroSanergyElectrical: '/images/hero-sanergy-transformer.jpg?v=hd1',
   homeTextiles: '/images/home-textiles.jpeg?v=hd1',
   terracottaBedSheet: '/images/coziana-terracotta-bed-sheet.png',

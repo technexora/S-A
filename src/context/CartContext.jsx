@@ -17,13 +17,20 @@ function readCart() {
       throw new TypeError('Stored cart data must be an array.');
     }
 
-    return parsed.filter(
+    const validItems = parsed.filter(
       (item) =>
         item &&
         typeof item.id === 'string' &&
         Number.isInteger(item.quantity) &&
         item.quantity > 0,
     );
+    const mergedType = /^(sanergy\/(?:filament-cylinder-and-tube|copper-riser-and-assembly-board))-type-(?:0[1-9]|1[0-2])$/;
+    const quantities = new Map();
+    for (const item of validItems) {
+      const id = item.id.replace(mergedType, '$1');
+      quantities.set(id, (quantities.get(id) ?? 0) + item.quantity);
+    }
+    return Array.from(quantities, ([id, quantity]) => ({ id, quantity }));
   } catch (error) {
     console.error('Unable to read the saved cart from local storage.', error);
     return [];

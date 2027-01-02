@@ -193,7 +193,7 @@ export default function Home() {
                   className="group relative col-span-2 h-[112px] overflow-hidden rounded-2xl bg-navy-900 shadow-[0_14px_32px_-18px_rgba(10,22,40,0.35)]"
                 >
                   <img
-                    src={MEDIA.companyMarketing}
+                    src={MEDIA.homeMarketingElectrical}
                     alt="S&A Marketing industrial supplies"
                     loading="lazy"
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
@@ -263,7 +263,12 @@ export default function Home() {
 
           <div className="mt-12 grid gap-7 md:grid-cols-2 lg:grid-cols-3">
             {COMPANIES.map((company) => (
-              <CompanyCard key={company.id} company={company} />
+              <CompanyCard
+                key={company.id}
+                company={company.slug === 'marketing'
+                  ? { ...company, image: MEDIA.homeMarketingElectrical }
+                  : company}
+              />
             ))}
           </div>
         </div>
